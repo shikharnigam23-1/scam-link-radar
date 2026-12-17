@@ -19,6 +19,7 @@ url, final_url, title, headings, text, form_fields, n_forms, n_password, n_links
 
 ## Repo layout
 - `notebooks/01_collect.ipynb` collect data (run twice a day for 7-10 days)
+- `notebooks/01b_new_domains.ipynb` new lookalike bank/brand domains from crt.sh into new_domains.csv (run once a day)
 - `notebooks/02_clean_embed.ipynb` cleaning + BoW, TF-IDF, Word2Vec, FastText, URL char n-grams
 - `notebooks/03_models.ipynb` 6 models x 4 feature sets, one stratified 80/20 split (random_state=42), accuracy/precision/recall/F1, 5-fold CV for the best
 - `notebooks/04_explore.ipynb` K-means scam types, PCA plot, cosine brand match, score crt.sh lookalike domains
