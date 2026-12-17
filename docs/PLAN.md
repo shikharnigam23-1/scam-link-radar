@@ -15,6 +15,10 @@ Dates assume the presentation around Jan 6, 2027.
 | 7 Presentation | Jan 2-6 | slides, demo script, rehearsal | to do |
 
 ## Next steps
-1. Run `notebooks/01_collect.ipynb` twice a day; note the scam/safe counts.
-2. Run `notebooks/01b_new_domains.ipynb` once a day (crt.sh lookalike domains into new_domains.csv).
+1. Run `notebooks/01_collect.ipynb` twice a day in browser Colab (File > Open notebook > GitHub); note the scam/safe counts.
+2. Run `notebooks/01b_new_domains.ipynb` once a day in browser Colab (crt.sh lookalike domains into new_domains.csv).
 3. Start `notebooks/02_clean_embed.ipynb` (prompts for each step are on the status board).
+
+## Where things run
+- 01 and 01b: browser Colab (they need Google Drive and touch live websites).
+- 02, 03, 04 and the dashboard: local Mac in VS Code, reading `data/pages.csv` downloaded from Drive.

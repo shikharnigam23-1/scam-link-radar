@@ -1,5 +1,6 @@
 # scraped data and models stay in Google Drive, not GitHub
 data/*.csv
+data/features/
 !data/snapshot_*.csv
 models/*.pkl
 *.joblib

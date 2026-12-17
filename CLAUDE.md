@@ -6,8 +6,10 @@ Read `docs/PLAN.md` for the phases, steps and current status before starting wor
 
 ## How the owner works
 - Shikhar vibe-codes most of the code. Explain what you change in plain words, keep code simple and well commented (every block gets a short comment saying what it does), in the style of the class lecture code: requests, BeautifulSoup, pandas, scikit-learn, nltk, gensim, matplotlib/seaborn.
-- Notebooks run on the **Colab kernel** through the VS Code Colab extension, not on the Mac. The Streamlit app runs locally.
-- Data and models live in Google Drive (`/content/drive/MyDrive/ABA_Scam_Radar`): `pages.csv`, `new_domains.csv`, `features/`, `best_model.pkl`, `vectorizer.pkl`. Never commit CSVs or .pkl files (see .gitignore).
+- Where things run:
+  - `01_collect` and `01b_new_domains` (they touch live websites) run ONLY in **Google Colab in the browser** (opened from GitHub). They save `pages.csv` and `new_domains.csv` to Google Drive (`MyDrive/ABA_Scam_Radar`). `drive.mount()` does not work through the VS Code Colab extension.
+  - `02`, `03`, `04` and the Streamlit app run **locally on the Mac** in VS Code (Python 3.12 venv, `pip install -r requirements.txt`). They only read text from the CSVs, never visit websites. Before running, Shikhar downloads the latest `pages.csv` and `new_domains.csv` from Drive into `data/`.
+  - Local paths: data in `data/`, features in `data/features/`, models in `models/` (`best_model.pkl`, `vectorizer.pkl`), tables and figures in `results/`. Never commit CSVs or .pkl files (see .gitignore).
 - Only use algorithms taught in the course: Naive Bayes, KNN, Decision Tree, Random Forest, SVM, ANN (MLPClassifier), PCA, K-means, BoW, TF-IDF, cosine similarity, Word2Vec, FastText. BERT is optional, only at the end.
 
 ## Safety rules (never relax these)
