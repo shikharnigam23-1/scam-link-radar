@@ -1,0 +1,10 @@
+# scraped data and models stay in Google Drive, not GitHub
+data/*.csv
+!data/snapshot_*.csv
+models/*.pkl
+*.joblib
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
