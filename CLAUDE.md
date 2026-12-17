@@ -17,7 +17,7 @@ Read `docs/PLAN.md` for the phases, steps and current status before starting wor
 - Never open a scam URL in a browser, never render fetched HTML in the dashboard (show text only), never use Selenium/Playwright on scam pages.
 
 ## Dataset columns (pages.csv)
-url, final_url, title, headings, text, form_fields, n_forms, n_password, n_links, n_ext_links, n_words, label (scam/safe), source (openphish / official_india / tranco), fetched_at
+url, final_url, title, headings, text, form_fields, n_forms, n_password, n_links, n_ext_links, n_words, label (scam/safe), source (openphish / phishing_database / official_india / tranco), fetched_at
 
 ## Repo layout
 - `notebooks/01_collect.ipynb` collect data (run twice a day for 7-10 days)
