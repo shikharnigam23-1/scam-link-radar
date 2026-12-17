@@ -24,7 +24,7 @@ def fetch_page(url):
             if len(raw) > MAX_BYTES:
                 return None
             final_url = r.url
-            html = raw.decode(r.encoding or "utf-8", errors="ignore")
+            html = raw          # raw bytes: BeautifulSoup reads the page's own charset
     except Exception:
         return None
     return parse_html(html, url, final_url)
