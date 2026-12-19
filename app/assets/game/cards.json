@@ -1,0 +1,256 @@
+[
+  {
+    "id": "r_sbi",
+    "shot": "sbi.png",
+    "url": "https://www.onlinesbi.sbi/",
+    "answer": "real",
+    "level": "easy",
+    "clue": "Official SBI site. The real address ends in .sbi, a domain only SBI can own.",
+    "image": "assets/game/cards/r_sbi.png",
+    "scam_element": "none"
+  },
+  {
+    "id": "r_hdfc",
+    "shot": "hdfc.png",
+    "url": "https://now.hdfc.bank.in/",
+    "answer": "real",
+    "level": "hard",
+    "clue": "Looks unusual, but it is real: .bank.in is the new RBI-only domain for Indian banks.",
+    "image": "assets/game/cards/r_hdfc.png",
+    "scam_element": "none"
+  },
+  {
+    "id": "r_icici",
+    "shot": "icici.png",
+    "url": "https://www.icicibank.com/",
+    "answer": "real",
+    "level": "easy",
+    "clue": "Official ICICI Bank site: icicibank.com with nothing added before or after it.",
+    "image": "assets/game/cards/r_icici.png",
+    "scam_element": "none"
+  },
+  {
+    "id": "r_amazon",
+    "shot": "amazon.png",
+    "url": "https://www.amazon.in/",
+    "answer": "real",
+    "level": "easy",
+    "clue": "Official Amazon India: the address is exactly amazon.in.",
+    "image": "assets/game/cards/r_amazon.png",
+    "scam_element": "none"
+  },
+  {
+    "id": "r_incometax",
+    "shot": "incometax.png",
+    "url": "https://eportal.incometax.gov.in/iec/foservices/#/login",
+    "answer": "real",
+    "level": "medium",
+    "clue": "Official e-Filing portal. Government sites end in .gov.in, and only the government can register them.",
+    "image": "assets/game/cards/r_incometax.png",
+    "scam_element": "none"
+  },
+  {
+    "id": "r_irctc",
+    "shot": "irctc.png",
+    "url": "https://www.irctc.co.in/nget/train-search",
+    "answer": "real",
+    "level": "easy",
+    "clue": "Official IRCTC: the domain is irctc.co.in and nothing else comes after it.",
+    "image": "assets/game/cards/r_irctc.png",
+    "scam_element": "none"
+  },
+  {
+    "id": "r_indiapost",
+    "shot": "indiapost.png",
+    "url": "https://www.indiapost.gov.in/",
+    "answer": "real",
+    "level": "medium",
+    "clue": "Official India Post. The page even warns about the fake links that copy it.",
+    "image": "assets/game/cards/r_indiapost.png",
+    "scam_element": "none"
+  },
+  {
+    "id": "r_flipkart",
+    "shot": "flipkart.png",
+    "url": "https://www.flipkart.com/",
+    "answer": "real",
+    "level": "easy",
+    "clue": "Official Flipkart: the address is exactly flipkart.com.",
+    "image": "assets/game/cards/r_flipkart.png",
+    "scam_element": "none"
+  },
+  {
+    "id": "r_kotak",
+    "shot": "kotak.png",
+    "url": "https://www.kotak.com/en/home.html",
+    "answer": "real",
+    "level": "easy",
+    "clue": "Official Kotak Mahindra Bank: kotak.com.",
+    "image": "assets/game/cards/r_kotak.png",
+    "scam_element": "none"
+  },
+  {
+    "id": "r_paytm",
+    "shot": "paytm.png",
+    "url": "https://paytm.com/",
+    "answer": "real",
+    "level": "easy",
+    "clue": "Official Paytm: the address is exactly paytm.com.",
+    "image": "assets/game/cards/r_paytm.png",
+    "scam_element": "none"
+  },
+  {
+    "id": "f_sbi_sbindi",
+    "shot": "sbi.png",
+    "url": "https://sbindi.com/",
+    "answer": "fake",
+    "level": "hard",
+    "source": "new_domains.csv (phishing_database)",
+    "clue": "Identical page, wrong address: sbindi.com is not onlinesbi.sbi. The page alone cannot tell you.",
+    "image": "assets/game/cards/f_sbi_sbindi.png",
+    "scam_element": "none"
+  },
+  {
+    "id": "f_sbi_global",
+    "shot": "sbi.png",
+    "url": "https://sbiglobal.net/login/kyc-update",
+    "answer": "fake",
+    "level": "medium",
+    "source": "new_domains.csv (phishing_database)",
+    "clue": "An urgent KYC threat and a .net address. SBI never asks for KYC updates through a link.",
+    "image": "assets/game/cards/f_sbi_global.png",
+    "scam_element": "banner"
+  },
+  {
+    "id": "f_hdfc_pan",
+    "shot": "hdfc.png",
+    "url": "https://hdfc-pan-up-date2.web.app/",
+    "answer": "fake",
+    "level": "medium",
+    "source": "new_domains.csv (phishing_database)",
+    "clue": "web.app is a free hosting service anyone can use. Banks do not run on it, and the PAN threat is a pressure trick.",
+    "image": "assets/game/cards/f_hdfc_pan.png",
+    "scam_element": "banner"
+  },
+  {
+    "id": "f_hdfc_online",
+    "shot": "hdfc.png",
+    "url": "https://hdfconline.co/netbanking/",
+    "answer": "fake",
+    "level": "hard",
+    "source": "new_domains.csv (phishing_database)",
+    "clue": "hdfconline.co sounds right, but HDFC uses hdfc.bank.in and hdfcbank.com. Watch for .co instead of .com.",
+    "image": "assets/game/cards/f_hdfc_online.png",
+    "scam_element": "none"
+  },
+  {
+    "id": "f_icici_typo",
+    "shot": "icici.png",
+    "url": "https://www.icicilbank.sbs/",
+    "answer": "fake",
+    "level": "hard",
+    "source": "new_domains.csv (phishing_database)",
+    "clue": "Look closely: icici-L-bank, plus the cheap .sbs ending. A one-letter typo is a classic trick.",
+    "image": "assets/game/cards/f_icici_typo.png",
+    "scam_element": "none"
+  },
+  {
+    "id": "f_icici_reward",
+    "shot": "icici.png",
+    "url": "https://iciciphone.com/rewards",
+    "answer": "fake",
+    "level": "medium",
+    "source": "new_domains.csv (phishing_database)",
+    "clue": "Free reward + card number + CVV = scam. No bank asks for your CVV to give you points.",
+    "image": "assets/game/cards/f_icici_reward.png",
+    "scam_element": "popup"
+  },
+  {
+    "id": "f_indiapost_parcel",
+    "shot": "indiapost.png",
+    "url": "https://indiapost.gov.ypaypro.top/track",
+    "answer": "fake",
+    "level": "medium",
+    "source": "new_domains.csv (phishing_database)",
+    "clue": "The address starts with indiapost.gov but the real domain is ypaypro.top. Read the end of the domain, not the start.",
+    "image": "assets/game/cards/f_indiapost_parcel.png",
+    "scam_element": "popup"
+  },
+  {
+    "id": "f_indiapost_govin",
+    "shot": "indiapost.png",
+    "url": "https://indiapost.govin.life/",
+    "answer": "fake",
+    "level": "hard",
+    "source": "new_domains.csv (phishing_database)",
+    "clue": "govin.life is not gov.in. A missing dot changes everything: this domain is owned by anyone.",
+    "image": "assets/game/cards/f_indiapost_govin.png",
+    "scam_element": "none"
+  },
+  {
+    "id": "f_irctc",
+    "shot": "irctc.png",
+    "url": "https://inter-irctc.co.in-records-employees.trailswag.ca/",
+    "answer": "fake",
+    "level": "medium",
+    "source": "new_domains.csv (phishing_database)",
+    "clue": "irctc.co.in appears inside the address, but the real domain is trailswag.ca, at the very end.",
+    "image": "assets/game/cards/f_irctc.png",
+    "scam_element": "none"
+  },
+  {
+    "id": "f_paytm_bank",
+    "shot": "paytm.png",
+    "url": "https://internetbanking-paytmbank.com/",
+    "answer": "fake",
+    "level": "hard",
+    "source": "new_domains.csv (phishing_database)",
+    "clue": "Long hyphenated brand-word domains are a red flag. Paytm uses paytm.com only.",
+    "image": "assets/game/cards/f_paytm_bank.png",
+    "scam_element": "none"
+  },
+  {
+    "id": "f_paytm_cashback",
+    "shot": "paytm.png",
+    "url": "https://paytm.heka-karya.com/cashback",
+    "answer": "fake",
+    "level": "medium",
+    "source": "new_domains.csv (phishing_database)",
+    "clue": "'Pay to receive' is always a scam. You never pay or enter a UPI PIN to receive money.",
+    "image": "assets/game/cards/f_paytm_cashback.png",
+    "scam_element": "popup"
+  },
+  {
+    "id": "f_kotak",
+    "shot": "kotak.png",
+    "url": "https://kotak111.github.io/",
+    "answer": "fake",
+    "level": "medium",
+    "source": "new_domains.csv (phishing_database)",
+    "clue": "github.io is a free personal-page host. A bank would never host its site there.",
+    "image": "assets/game/cards/f_kotak.png",
+    "scam_element": "banner"
+  },
+  {
+    "id": "f_amazon_win",
+    "shot": "amazon.png",
+    "url": "https://amazon.discoveryloft.com/",
+    "answer": "fake",
+    "level": "easy",
+    "source": "pages_clean.csv (scam label)",
+    "clue": "Too good to be true, and the domain is discoveryloft.com, not amazon.in.",
+    "image": "assets/game/cards/f_amazon_win.png",
+    "scam_element": "popup"
+  },
+  {
+    "id": "f_amazon_ma",
+    "shot": "amazon.png",
+    "url": "https://ma-amazon.com/",
+    "answer": "fake",
+    "level": "hard",
+    "source": "pages_clean.csv (scam label)",
+    "clue": "Same page, but ma-amazon.com is not Amazon. A prefix and a hyphen make a brand-new domain.",
+    "image": "assets/game/cards/f_amazon_ma.png",
+    "scam_element": "none"
+  }
+]
