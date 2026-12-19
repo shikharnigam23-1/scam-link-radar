@@ -15,3 +15,6 @@ models/*.npy
 # deploy snapshot for Streamlit Cloud is allowed (Shikhar, Dec 19)
 !app/snapshot/
 !app/snapshot/**
+
+# the class game shared file (session only)
+app/votes.json
