@@ -112,7 +112,10 @@ app/
    - Default-vs-tuned table, the K-means scam types and the PCA plot images from `results/`.
 6. **Human vs Machine (class game)**
    - **Rounds and controls**
-     - 20 rounds (10 real, 10 fake) in a fixed mixed order, stored in `game_rounds.json`.
+     - FINAL: use the 24 ready-made cards in `app/assets/game/cards.json` (10 real, 14 fake; image, url,
+       answer, level, clue; see `docs/DASHBOARD_PLAN_game_cards.md`). Crop the card's own 52 px browser bar
+       and draw our large address bar with the card's `url` (host in bold), as the prototype does.
+     - (Older idea, replaced by the cards:) 20 rounds (10 real, 10 fake) in a fixed mixed order, stored in `game_rounds.json`.
      - Each round has: `ans`, `url` (the address shown in our drawn browser bar), `brand`, `img`
        (screenshot file, if any), page text for a redrawn round, and three clues, each with type (red or
        green), text and position (`addr`, or an x%/y% point on the image).

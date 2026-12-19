@@ -283,6 +283,10 @@ body[data-theme="white"] .member:hover,body[data-theme="white"] .kpi:hover{box-s
 .navpill{position:absolute;left:16px;right:16px;height:50px;border-radius:980px;background:var(--glass-2);box-shadow:inset 0 0 0 1px var(--edge);transform:translateY(var(--py));transition:transform .55s var(--ease-out);z-index:0;pointer-events:none}
 .nav{position:relative;z-index:1}.nav[aria-current="page"]{background:none;box-shadow:none}
 @media (prefers-reduced-motion:reduce){.hero h2 .wd>span,.hero p,.hero .chips,.hero .radar{transform:none!important;opacity:1!important}.rv{opacity:1;transform:none}}
+.card-mode{background:#0b0d12}.addr.big{font-size:15px;padding:9px 14px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.addr.big b{color:#0b1430;font-weight:600}.addr .pfx{color:#8a93a8}.card-mode .stamp{left:50%;top:55%}
+.lvl{position:absolute;z-index:3;top:62px;right:12px;padding:3px 10px;border-radius:980px;font-size:11.5px;font-weight:800;text-transform:capitalize;background:rgba(0,0,0,.6);color:#fff;backdrop-filter:blur(8px)}
+.lvl-hard{background:rgba(227,56,76,.85)}.lvl-medium{background:rgba(201,122,6,.85)}.lvl-easy{background:rgba(15,158,106,.85)}
+.clue-txt{margin-top:8px;font-size:14.5px;line-height:1.55}
 </style>
 </head>
 <body data-theme="glass">
@@ -452,7 +456,7 @@ body[data-theme="white"] .member:hover,body[data-theme="white"] .kpi:hover{box-s
   <div class="grid game" style="margin-top:18px">
     <div>
       <div class="card shot-wrap">
-        <div class="shot-h"><h3 id="rtitle">Round 1 of 20: real or fake?</h3><span class="sub">Look at the page, then decide before the timer ends</span></div>
+        <div class="shot-h"><h3 id="rtitle">Card 1 of 24: real or fake?</h3><span class="sub">Read the address bar first, then decide before the timer ends</span></div>
         <div class="browser" id="browser"></div>
         <div class="votes" id="votes"><button class="vote scam" data-a="scam">It's fake</button><button class="vote safe" data-a="safe">It's real</button></div>
         <div class="reveal" id="reveal"></div>
@@ -571,9 +575,18 @@ const SHOT={
 Object.entries(SHOT).forEach(([i,o])=>Object.assign(ROUNDS[i],o));
 // shuffle so real and fake rounds are mixed (fixed order for the class demo)
 const ORDER=[1,6,2,9,3,4,7,0,5,10,15,8,11,13,12,16,17,14,19,18];
+// FINAL GAME: 24 cards made from real official-site screenshots (app/assets/game/cards.json).
+// Fake cards show real scam addresses from our own dataset; some add a typical scam banner or pop-up.
+const CARDS=[{"id": "f_amazon_win", "ans": "scam", "img": "cards/f_amazon_win.jpg", "level": "easy", "el": "popup", "clue": "Too good to be true, and the domain is discoveryloft.com, not amazon.in.", "url": "https://amazon.discoveryloft.com/"}, {"id": "r_kotak", "ans": "safe", "img": "cards/r_kotak.jpg", "level": "easy", "el": "none", "clue": "Official Kotak Mahindra Bank: kotak.com.", "url": "https://www.kotak.com/en/home.html"}, {"id": "f_kotak", "ans": "scam", "img": "cards/f_kotak.jpg", "level": "medium", "el": "banner", "clue": "github.io is a free personal-page host. A bank would never host its site there.", "url": "https://kotak111.github.io/"}, {"id": "f_sbi_global", "ans": "scam", "img": "cards/f_sbi_global.jpg", "level": "medium", "el": "banner", "clue": "An urgent KYC threat and a .net address. SBI never asks for KYC updates through a link.", "url": "https://sbiglobal.net/login/kyc-update"}, {"id": "r_amazon", "ans": "safe", "img": "cards/r_amazon.jpg", "level": "easy", "el": "none", "clue": "Official Amazon India: the address is exactly amazon.in.", "url": "https://www.amazon.in/"}, {"id": "f_icici_reward", "ans": "scam", "img": "cards/f_icici_reward.jpg", "level": "medium", "el": "popup", "clue": "Free reward + card number + CVV = scam. No bank asks for your CVV to give you points.", "url": "https://iciciphone.com/rewards"}, {"id": "r_sbi", "ans": "safe", "img": "cards/r_sbi.jpg", "level": "easy", "el": "none", "clue": "Official SBI site. The real address ends in .sbi, a domain only SBI can own.", "url": "https://www.onlinesbi.sbi/"}, {"id": "f_hdfc_pan", "ans": "scam", "img": "cards/f_hdfc_pan.jpg", "level": "medium", "el": "banner", "clue": "web.app is a free hosting service anyone can use. Banks do not run on it, and the PAN threat is a pressure trick.", "url": "https://hdfc-pan-up-date2.web.app/"}, {"id": "f_irctc", "ans": "scam", "img": "cards/f_irctc.jpg", "level": "medium", "el": "none", "clue": "irctc.co.in appears inside the address, but the real domain is trailswag.ca, at the very end.", "url": "https://inter-irctc.co.in-records-employees.trailswag.ca/"}, {"id": "r_irctc", "ans": "safe", "img": "cards/r_irctc.jpg", "level": "easy", "el": "none", "clue": "Official IRCTC: the domain is irctc.co.in and nothing else comes after it.", "url": "https://www.irctc.co.in/nget/train-search"}, {"id": "f_indiapost_parcel", "ans": "scam", "img": "cards/f_indiapost_parcel.jpg", "level": "medium", "el": "popup", "clue": "The address starts with indiapost.gov but the real domain is ypaypro.top. Read the end of the domain, not the start.", "url": "https://indiapost.gov.ypaypro.top/track"}, {"id": "r_paytm", "ans": "safe", "img": "cards/r_paytm.jpg", "level": "easy", "el": "none", "clue": "Official Paytm: the address is exactly paytm.com.", "url": "https://paytm.com/"}, {"id": "f_paytm_cashback", "ans": "scam", "img": "cards/f_paytm_cashback.jpg", "level": "medium", "el": "popup", "clue": "'Pay to receive' is always a scam. You never pay or enter a UPI PIN to receive money.", "url": "https://paytm.heka-karya.com/cashback"}, {"id": "f_sbi_sbindi", "ans": "scam", "img": "cards/f_sbi_sbindi.jpg", "level": "hard", "el": "none", "clue": "Identical page, wrong address: sbindi.com is not onlinesbi.sbi. The page alone cannot tell you.", "url": "https://sbindi.com/"}, {"id": "r_flipkart", "ans": "safe", "img": "cards/r_flipkart.jpg", "level": "easy", "el": "none", "clue": "Official Flipkart: the address is exactly flipkart.com.", "url": "https://www.flipkart.com/"}, {"id": "f_icici_typo", "ans": "scam", "img": "cards/f_icici_typo.jpg", "level": "hard", "el": "none", "clue": "Look closely: icici-L-bank, plus the cheap .sbs ending. A one-letter typo is a classic trick.", "url": "https://www.icicilbank.sbs/"}, {"id": "r_icici", "ans": "safe", "img": "cards/r_icici.jpg", "level": "easy", "el": "none", "clue": "Official ICICI Bank site: icicibank.com with nothing added before or after it.", "url": "https://www.icicibank.com/"}, {"id": "f_amazon_ma", "ans": "scam", "img": "cards/f_amazon_ma.jpg", "level": "hard", "el": "none", "clue": "Same page, but ma-amazon.com is not Amazon. A prefix and a hyphen make a brand-new domain.", "url": "https://ma-amazon.com/"}, {"id": "r_indiapost", "ans": "safe", "img": "cards/r_indiapost.jpg", "level": "medium", "el": "none", "clue": "Official India Post. The page even warns about the fake links that copy it.", "url": "https://www.indiapost.gov.in/"}, {"id": "f_paytm_bank", "ans": "scam", "img": "cards/f_paytm_bank.jpg", "level": "hard", "el": "none", "clue": "Long hyphenated brand-word domains are a red flag. Paytm uses paytm.com only.", "url": "https://internetbanking-paytmbank.com/"}, {"id": "r_incometax", "ans": "safe", "img": "cards/r_incometax.jpg", "level": "medium", "el": "none", "clue": "Official e-Filing portal. Government sites end in .gov.in, and only the government can register them.", "url": "https://eportal.incometax.gov.in/iec/foservices/#/login"}, {"id": "f_hdfc_online", "ans": "scam", "img": "cards/f_hdfc_online.jpg", "level": "hard", "el": "none", "clue": "hdfconline.co sounds right, but HDFC uses hdfc.bank.in and hdfcbank.com. Watch for .co instead of .com.", "url": "https://hdfconline.co/netbanking/"}, {"id": "r_hdfc", "ans": "safe", "img": "cards/r_hdfc.jpg", "level": "hard", "el": "none", "clue": "Looks unusual, but it is real: .bank.in is the new RBI-only domain for Indian banks.", "url": "https://now.hdfc.bank.in/"}, {"id": "f_indiapost_govin", "ans": "scam", "img": "cards/f_indiapost_govin.jpg", "level": "hard", "el": "none", "clue": "govin.life is not gov.in. A missing dot changes everything: this domain is owned by anyone.", "url": "https://indiapost.govin.life/"}];
+const GAME=CARDS;
 let R=0,pts=0,streak=0,tmr=null,left=15,answered=false;const results=[];
 const browser=document.getElementById("browser");
-function drawRound(){const r=ROUNDS[ORDER[R]];answered=false;
+function drawRound(){const r=GAME[R];answered=false;
+  if(r.clue){document.getElementById("rtitle").textContent=`Card ${R+1} of ${GAME.length}: real or fake?`;
+    browser.className="browser card-mode";
+    const u=new URL(r.url);const host=u.host;const rest=r.url.slice(r.url.indexOf(host)+host.length);
+    browser.innerHTML=`<div class="bchrome"><span class="tl"><i></i><i></i><i></i></span><div class="addr big"><span>🔒</span><span class="pfx">https://</span><b>${host}</b><span class="pfx">${rest}</span></div></div><div class="bshot"><img class="bimg" src="${r.img}" alt="Website card ${R+1}"></div><span class="lvl lvl-${r.level}">${r.level}</span><div class="stamp ${r.ans==="scam"?"fake":"real"}">${r.ans==="scam"?"FAKE":"REAL"}</div>`;
+    document.getElementById("votes").removeAttribute("aria-disabled");document.getElementById("reveal").classList.remove("on");document.getElementById("split").hidden=true;drawDots();startTimer();return}
   document.getElementById("rtitle").textContent=`Round ${R+1} of ${ROUNDS.length}: real or fake?`;
   browser.className="browser";
   browser.innerHTML=`<div class="bchrome"><span class="tl"><i></i><i></i><i></i></span><div class="addr" data-at="addr"><span>${r.lock}</span>${r.url}</div></div>
@@ -585,24 +598,25 @@ function drawRound(){const r=ROUNDS[ORDER[R]];answered=false;
   document.getElementById("votes").removeAttribute("aria-disabled");
   const rv=document.getElementById("reveal");rv.classList.remove("on");document.getElementById("split").hidden=true;
   drawDots();startTimer()}
-function drawDots(){document.getElementById("dots").innerHTML=Array.from({length:ROUNDS.length},(_,i)=>`<i class="${i<results.length?(results[i]?"ok":"bad"):i===R?"cur":""}"></i>`).join("")}
+function drawDots(){document.getElementById("dots").innerHTML=Array.from({length:GAME.length},(_,i)=>`<i class="${i<results.length?(results[i]?"ok":"bad"):i===R?"cur":""}"></i>`).join("")}
 function startTimer(){clearInterval(tmr);left=12;const el=document.getElementById("timer");const tick=()=>{el.style.setProperty("--p",left/12*100);el.style.setProperty("--tc",left<=5?"var(--red)":"var(--blue-2)");document.getElementById("secs").textContent=left};tick();
   tmr=setInterval(()=>{if(!document.getElementById("v-game").classList.contains("on"))return;left--;tick();if(left<=0)answer(null)},1000)}
-function answer(a){if(answered)return;answered=true;clearInterval(tmr);const r=ROUNDS[ORDER[R]];const ok=a===r.ans;
+function answer(a){if(answered)return;answered=true;clearInterval(tmr);const r=GAME[R];const ok=a===r.ans;
   if(ok){streak++;pts+=100+left*10+(streak>1?50:0)}else{streak=0;pts=Math.max(0,pts-50)}results.push(ok);
   document.getElementById("pts").textContent=pts;document.getElementById("streak").textContent=streak>1?streak+" 🔥":streak;
   document.getElementById("votes").setAttribute("aria-disabled","true");browser.classList.add("done");drawDots();
+  if(r.classFake==null){r.classFake=r.ans==="scam"?({easy:78,medium:55,hard:31})[r.level]:({easy:22,medium:41,hard:63})[r.level]}
   const sp=document.getElementById("split");sp.hidden=false;const sf=document.getElementById("sf"),sr=document.getElementById("sr");sf.style.width=sr.style.width="0";
   requestAnimationFrame(()=>requestAnimationFrame(()=>{sf.style.width=r.classFake+"%";sr.style.width=(100-r.classFake)+"%"}));
   document.getElementById("sfl").textContent=r.classFake+"% said fake";document.getElementById("srl").textContent=(100-r.classFake)+"% said real";
   const head=a===null?`<b class="amber">Time's up.</b>`:ok?`<b class="green">Correct! +${100+left*10}</b>`:`<b class="red">Not this time. −50</b>`;
-  const mv=r.model>.5?`fake (${Math.round(r.model*100)}% sure)`:`real (${Math.round((1-r.model)*100)}% sure)`;
+  const mv=r.model==null?null:(r.model>.5?`fake (${Math.round(r.model*100)}% sure)`:`real (${Math.round((1-r.model)*100)}% sure)`);
   const rv=document.getElementById("reveal");
-  rv.innerHTML=`${head} This page is <b>${r.ans==="scam"?"fake":"real"}</b>. The SVM said ${mv}. The clues:
+  rv.innerHTML=r.clue?`${head} This website is <b>${r.ans==="scam"?"fake":"real"}</b>.<p class="clue-txt">${r.clue}</p><button class="next" id="next">${R<GAME.length-1?"Next card":"Play again"}</button>`:`${head} This page is <b>${r.ans==="scam"?"fake":"real"}</b>. The SVM said ${mv}. The clues:
    <ol>${r.clues.map((c,k)=>`<li><b class="n" style="background:${c.c==="r"?"#e3384c":"#0f9e6a"}">${k+1}</b>${c.txt}</li>`).join("")}</ol>
-   <button class="next" id="next">${R<ROUNDS.length-1?"Next round":"Play again"}</button>`;
+   <button class="next" id="next">${R<GAME.length-1?"Next card":"Play again"}</button>`;
   rv.classList.remove("on");void rv.offsetWidth;rv.classList.add("on");
-  document.getElementById("next").onclick=()=>{R=(R+1)%ROUNDS.length;if(R===0){results.length=0;pts=0;streak=0;document.getElementById("pts").textContent=0;document.getElementById("streak").textContent=0}drawRound()}}
+  document.getElementById("next").onclick=()=>{R=(R+1)%GAME.length;if(R===0){results.length=0;pts=0;streak=0;document.getElementById("pts").textContent=0;document.getElementById("streak").textContent=0}drawRound()}}
 document.querySelectorAll(".vote").forEach(b=>b.addEventListener("click",()=>answer(b.dataset.a)));
 drawRound();
 window.__answer=answer;
