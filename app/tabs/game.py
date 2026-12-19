@@ -38,9 +38,17 @@ def lan_ip():
 
 
 def app_url():
-    """The address phones should open: APP_URL setting if given, else the address this page was opened at.
-    'localhost' only works on the laptop itself, so it is swapped for the laptop's Wi-Fi address."""
-    url = os.environ.get("APP_URL") or st.session_state.get("app_url_override")
+    """The address the QR code sends phones to. In order:
+    1. the presenter box or an APP_URL setting (manual override),
+    2. public_url in Streamlit secrets (optional),
+    3. the address this page was opened at: on Streamlit Cloud that is the public link,
+    4. on the laptop, 'localhost' only works on the laptop itself, so it is swapped for its Wi-Fi address."""
+    url = st.session_state.get("app_url_override") or os.environ.get("APP_URL")
+    if not url:
+        try:
+            url = st.secrets.get("public_url")
+        except Exception:      # no secrets file: that's fine
+            url = None
     if not url:
         try:
             url = st.context.url
