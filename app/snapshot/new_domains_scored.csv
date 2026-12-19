@@ -1,0 +1,211 @@
+brand,domain,source,label,logged_at,collected_at,reg_domain,url_scam_score,cheap_ending,free_hosting,brand_borrowed,scam_word,fake_ending,messy_name,red_flags,verdict,brand_similarity
+icici,applyonline-icici229392-ea696f.ingress-earth.ewp.live,phishing_database,scam,,2026-12-17T09:49:34+00:00,ingress-earth.ewp.live,0.63,True,True,True,True,False,True,5,likely fake,0.056
+hdfc,hdfc-32-pan-update.web.app,phishing_database,scam,,2026-12-17T09:49:34+00:00,hdfc-32-pan-update.web.app,0.668,False,True,False,True,False,True,3,likely fake,0.071
+sbi,sbiwxlfoppmjnwenpzolkwomic.polished-shore-301017.uk.r.appspot.com,phishing_database,scam,,2026-12-17T09:49:34+00:00,r.appspot.com,0.652,False,True,True,False,False,True,3,likely fake,0.032
+hdfc,hdfc-pan-up-date2.web.app,phishing_database,scam,,2026-12-17T09:49:34+00:00,hdfc-pan-up-date2.web.app,0.642,False,True,False,True,False,True,3,likely fake,0.074
+sbi,sbijhfhd.wwwaz1-ss106.a2hosted.com,phishing_database,scam,,2026-12-17T09:49:34+00:00,wwwaz1-ss106.a2hosted.com,0.551,False,True,True,False,False,True,3,likely fake,0.084
+sbi,sbitryfh.wwwaz1-ss106.a2hosted.com,phishing_database,scam,,2026-12-17T09:49:34+00:00,wwwaz1-ss106.a2hosted.com,0.547,False,True,True,False,False,True,3,likely fake,0.084
+icici,icici-prudential-asset-management-company-enterprise-account.workers.dev,crtsh,unknown,2026-09-27T00:01:37+00:00,2026-12-18T11:09:24+00:00,icici-prudential-asset-management-company-enterprise-account.workers.dev,0.544,False,True,False,True,False,True,3,likely fake,0.075
+paytm,paytmearning11.000webhostapp.com,phishing_database,scam,,2026-12-17T09:49:34+00:00,paytmearning11.000webhostapp.com,0.514,False,True,False,True,False,True,3,likely fake,0.154
+icici,handle-icici-enach-webhook.openbank.workers.dev,crtsh,unknown,2026-09-23T03:29:06+00:00,2026-12-18T11:09:24+00:00,openbank.workers.dev,0.487,False,True,True,False,False,True,3,likely fake,0.104
+sbi,sbisec.co.jp.liuzikaka.cyou,phishing_database,scam,,2026-12-17T09:49:34+00:00,liuzikaka.cyou,0.439,True,False,True,False,True,False,3,likely fake,0.055
+irctc,inter-irctc.co.in-records-employees.trailswag.ca,phishing_database,scam,,2026-12-17T09:49:34+00:00,trailswag.ca,0.438,False,False,True,False,True,True,3,likely fake,0.309
+indiapost,indiapost.gov.ypaypro.top,phishing_database,scam,,2026-12-17T09:49:34+00:00,ypaypro.top,0.362,True,False,True,False,True,False,3,likely fake,0.441
+indiapost,indiapost.gov.bilibil.top,phishing_database,scam,,2026-12-17T09:49:34+00:00,bilibil.top,0.325,True,False,True,False,True,False,3,likely fake,0.436
+indiapost,indiapost.gov.gyiaeu.top,phishing_database,scam,,2026-12-17T09:49:34+00:00,gyiaeu.top,0.291,True,False,True,False,True,False,3,likely fake,0.452
+indiapost,indiapost.gov.ykoil.top,phishing_database,scam,,2026-12-17T09:49:34+00:00,ykoil.top,0.287,True,False,True,False,True,False,3,likely fake,0.473
+indiapost,indiapost.gov.ceibigj.top,phishing_database,scam,,2026-12-17T09:49:34+00:00,ceibigj.top,0.286,True,False,True,False,True,False,3,likely fake,0.436
+indiapost,indiapost.gov.guangm.top,phishing_database,scam,,2026-12-17T09:49:34+00:00,guangm.top,0.283,True,False,True,False,True,False,3,likely fake,0.453
+indiapost,indiapost.gov.eyssebd.top,phishing_database,scam,,2026-12-17T09:49:34+00:00,eyssebd.top,0.281,True,False,True,False,True,False,3,likely fake,0.434
+indiapost,indiapost.gov.gjaipio.top,phishing_database,scam,,2026-12-17T09:49:34+00:00,gjaipio.top,0.28,True,False,True,False,True,False,3,likely fake,0.438
+indiapost,indiapost.gov.bdzhpc.top,phishing_database,scam,,2026-12-17T09:49:34+00:00,bdzhpc.top,0.271,True,False,True,False,True,False,3,likely fake,0.451
+indiapost,indiapost.gov.wzdygy.top,phishing_database,scam,,2026-12-17T09:49:34+00:00,wzdygy.top,0.271,True,False,True,False,True,False,3,likely fake,0.448
+indiapost,indiapost.gov.itvsqtr.top,phishing_database,scam,,2026-12-17T09:49:34+00:00,itvsqtr.top,0.262,True,False,True,False,True,False,3,likely fake,0.523
+indiapost,indiapost.gov.atxxycp.top,phishing_database,scam,,2026-12-17T09:49:34+00:00,atxxycp.top,0.254,True,False,True,False,True,False,3,likely fake,0.434
+hdfc,hdfc-sec-kohl-newoip.vercel.app,phishing_database,scam,,2026-12-17T09:49:34+00:00,hdfc-sec-kohl-newoip.vercel.app,0.773,False,True,False,False,False,True,2,likely fake,0.063
+hdfc,loginmicrosoftonlinesettings.hdfcbank.cnsa.ao,phishing_database,scam,,2026-12-17T09:49:34+00:00,cnsa.ao,0.676,False,False,True,True,False,False,2,likely fake,0.262
+kotak,kotak111.github.io,phishing_database,scam,,2026-12-17T09:49:34+00:00,kotak111.github.io,0.674,False,True,False,False,False,True,2,likely fake,0.143
+kotak,kotak-keberuntungan-matematika--bilangan-bulat--1.pages.dev,crtsh,unknown,2026-10-03T19:42:46+00:00,2026-12-18T10:42:48+00:00,kotak-keberuntungan-matematika--bilangan-bulat--1.pages.dev,0.63,False,True,False,False,False,True,2,likely fake,0.073
+icici,mumdc2-ibg-panorama-sec-pa-200.icicibankltd.com,crtsh,unknown,2026-09-28T00:00:00+00:00,2026-12-18T11:09:24+00:00,icicibankltd.com,0.514,False,False,False,True,False,True,2,likely fake,0.234
+icici,www.mumdc2-ibg-panorama-sec-pa-200.icicibankltd.com,crtsh,unknown,2026-09-28T00:00:00+00:00,2026-12-18T11:09:24+00:00,icicibankltd.com,0.497,False,False,False,True,False,True,2,likely fake,0.224
+icici,icicibanksecondchannel.com.cheissinc.com,phishing_database,scam,,2026-12-17T09:49:34+00:00,cheissinc.com,0.458,False,False,True,False,True,False,2,likely fake,0.29
+icici,icici-games-yono.club,crtsh,unknown,2026-09-23T02:37:30+00:00,2026-12-18T11:09:24+00:00,icici-games-yono.club,0.43,True,False,False,False,False,True,2,likely fake,0.136
+axisbank,axisbankkyc.wuaze.com,phishing_database,scam,,2026-12-17T09:49:34+00:00,axisbankkyc.wuaze.com,0.423,False,True,False,True,False,False,2,likely fake,0.382
+hdfc,hdfcbank.com.dragonflydowser.com,phishing_database,scam,,2026-12-17T09:49:34+00:00,dragonflydowser.com,0.385,False,False,True,False,True,False,2,likely fake,0.434
+axisbank,axisbankrecruitment.rf.gd,phishing_database,scam,,2026-12-17T09:49:34+00:00,axisbankrecruitment.rf.gd,0.366,False,True,False,True,False,False,2,likely fake,0.303
+indiapost,indiapost.sunbofan.top,phishing_database,scam,,2026-12-17T09:49:34+00:00,sunbofan.top,0.355,True,False,True,False,False,False,2,likely fake,0.271
+indiapost,indiapost.souil.xyz,phishing_database,scam,,2026-12-17T09:49:34+00:00,souil.xyz,0.352,True,False,True,False,False,False,2,likely fake,0.29
+indiapost,indiapost.zyttja.top,phishing_database,scam,,2026-12-17T09:49:34+00:00,zyttja.top,0.331,True,False,True,False,False,False,2,likely fake,0.29
+axisbank,axisbankolympuscreditcard.poshvine.com,phishing_database,scam,,2026-12-17T09:49:34+00:00,poshvine.com,0.324,False,False,True,True,False,False,2,likely fake,0.268
+indiapost,indiapost.isirina.top,phishing_database,scam,,2026-12-17T09:49:34+00:00,isirina.top,0.322,True,False,True,False,False,False,2,likely fake,0.282
+indiapost,indiapost.xhfish.top,phishing_database,scam,,2026-12-17T09:49:34+00:00,xhfish.top,0.319,True,False,True,False,False,False,2,likely fake,0.291
+indiapost,indiapost.inflab.top,phishing_database,scam,,2026-12-17T09:49:34+00:00,inflab.top,0.31,True,False,True,False,False,False,2,likely fake,0.311
+indiapost,indiapost.govin.life,phishing_database,scam,,2026-12-17T09:49:34+00:00,govin.life,0.307,True,False,True,False,False,False,2,likely fake,0.47
+indiapost,indiapost.gonvi.top,phishing_database,scam,,2026-12-17T09:49:34+00:00,gonvi.top,0.305,True,False,True,False,False,False,2,likely fake,0.421
+hdfc,microservices-apigtw-prod.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.752,False,False,False,False,False,True,1,brand's own servers? (check),0.241
+hdfc,microservices-apigtw-uat.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.743,False,False,False,False,False,True,1,brand's own servers? (check),0.254
+hdfc,hdfc-refer-a-friend.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.709,False,False,False,False,False,True,1,brand's own servers? (check),0.323
+hdfc,hdfcgjbjbjfd.pages.dev,phishing_database,scam,,2026-12-17T09:49:34+00:00,hdfcgjbjbjfd.pages.dev,0.701,False,True,False,False,False,False,1,likely fake,0.076
+kotak,kotakneo.online,crtsh,unknown,2026-09-25T00:00:00+00:00,2026-12-18T10:42:48+00:00,kotakneo.online,0.697,True,False,False,False,False,False,1,likely fake,0.173
+hdfc,lifeai-sms-service.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.668,False,False,False,False,False,True,1,brand's own servers? (check),0.316
+hdfc,mist-test-preprod.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.667,False,False,False,False,False,True,1,brand's own servers? (check),0.258
+hdfc,emp-notifier.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.664,False,False,False,False,False,True,1,brand's own servers? (check),0.295
+hdfc,instainsure-nh.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.658,False,False,False,False,False,True,1,brand's own servers? (check),0.314
+hdfc,instainsure-api-uat.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.658,False,False,False,False,False,True,1,brand's own servers? (check),0.296
+hdfc,instaprl-uat.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.653,False,False,False,False,False,True,1,brand's own servers? (check),0.345
+hdfc,acc-aggregator.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.649,False,False,False,False,False,True,1,brand's own servers? (check),0.293
+hdfc,instainsure-uat.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.64,False,False,False,False,False,True,1,brand's own servers? (check),0.329
+icici,icici-2pf.pages.dev,crtsh,unknown,2026-09-23T17:57:32+00:00,2026-12-18T11:09:24+00:00,icici-2pf.pages.dev,0.638,False,True,False,False,False,False,1,likely fake,0.156
+sbi,"sbi financial and economic research institute co., ltd.",crtsh,unknown,2026-09-28T00:00:00+00:00,2026-12-18T11:09:24+00:00,", ltd.",0.638,False,False,True,False,False,False,1,likely fake,0.137
+hdfc,mf-uat.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.627,False,False,False,False,False,True,1,brand's own servers? (check),0.424
+hdfc,instaquote-m.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.626,False,False,False,False,False,True,1,brand's own servers? (check),0.309
+hdfc,acc-aggregator-external.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.623,False,False,False,False,False,True,1,brand's own servers? (check),0.239
+hdfc,nucleus-v2.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.62,False,False,False,False,False,True,1,brand's own servers? (check),0.328
+hdfc,instainsure-nonhbank-api-uat.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.619,False,False,False,False,False,True,1,brand's own servers? (check),0.237
+axisbank,axisbankybp.online-ap1.com,phishing_database,scam,,2026-12-17T09:49:34+00:00,online-ap1.com,0.617,False,False,True,False,False,False,1,likely fake,0.344
+hdfc,ne-docs-m.apps-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,apps-hdfclife.com,0.617,False,False,False,False,False,True,1,likely fake,0.287
+hdfc,customer-uat.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.616,False,False,False,False,False,True,1,brand's own servers? (check),0.335
+sbi,dev-splus.sbi-shinsei.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbi-shinsei.com,0.6,False,False,False,False,False,True,1,brand's own servers? (check),0.054
+hdfc,nucleus-v2-uat.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.595,False,False,False,False,False,True,1,brand's own servers? (check),0.307
+hdfc,customer-trnact-uat.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.594,False,False,False,False,False,True,1,brand's own servers? (check),0.267
+hdfc,lifeai-pp-mob.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.592,False,False,False,False,False,True,1,brand's own servers? (check),0.344
+hdfc,lifeai-uat.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.59,False,False,False,False,False,True,1,brand's own servers? (check),0.421
+sbi,join-group-gay.sbitsc.com,phishing_database,scam,,2026-12-17T09:49:34+00:00,sbitsc.com,0.581,False,False,False,False,False,True,1,likely fake,0.024
+hdfc,lifeai-sme-solution.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.577,False,False,False,False,False,True,1,brand's own servers? (check),0.288
+axisbank,axisbankybp-v4.azurewebsites.net,phishing_database,scam,,2026-12-17T09:49:34+00:00,axisbankybp-v4.azurewebsites.net,0.577,False,True,False,False,False,False,1,likely fake,0.265
+hdfc,rider-journey.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.576,False,False,False,False,False,True,1,brand's own servers? (check),0.295
+sbi,spl-hp-uataws.sbi-shinsei.com,crtsh,unknown,2026-09-24T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbi-shinsei.com,0.565,False,False,False,False,False,True,1,brand's own servers? (check),0.049
+hdfc,hdfc-international.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.558,False,False,False,False,False,True,1,brand's own servers? (check),0.377
+hdfc,hdfc asset management company limited,crtsh,unknown,2026-09-28T00:00:00+00:00,2026-12-18T10:42:48+00:00,hdfc asset management company limited,0.547,False,False,False,True,False,False,1,likely fake,0.084
+hdfc,life-wellness.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.541,False,False,False,False,False,True,1,brand's own servers? (check),0.329
+hdfc,hdfc ergo general insurance company limited,crtsh,unknown,2026-10-06T00:00:00+00:00,2026-12-18T10:42:48+00:00,hdfc ergo general insurance company limited,0.538,False,False,False,True,False,False,1,likely fake,0.11
+hdfc,hdfc-international-prod-mob.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.535,False,False,False,False,False,True,1,brand's own servers? (check),0.305
+hdfc,digfin-bankstatement.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.533,False,False,False,False,False,True,1,brand's own servers? (check),0.267
+hdfc,rider-journey-mob-uat.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.533,False,False,False,False,False,True,1,brand's own servers? (check),0.253
+hdfc,hdfc life insurance company ltd,crtsh,unknown,2026-10-13T00:00:00+00:00,2026-12-18T10:42:48+00:00,hdfc life insurance company ltd,0.521,False,False,False,True,False,False,1,likely fake,0.14
+sbi,spineapi.sbicardservice.com,crtsh,unknown,2026-10-13T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbicardservice.com,0.517,False,False,False,True,False,False,1,likely fake,0.249
+hdfc,hdfc-international-uat-mob.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.509,False,False,False,False,False,True,1,brand's own servers? (check),0.318
+hdfc,digfin-bankstatement-uat-be.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.508,False,False,False,False,False,True,1,brand's own servers? (check),0.229
+hdfc,hdfc life insurance company limited,crtsh,unknown,2026-10-10T00:00:00+00:00,2026-12-18T10:42:48+00:00,hdfc life insurance company limited,0.508,False,False,False,True,False,False,1,likely fake,0.133
+sbi,www.spineapi.sbicardservice.com,crtsh,unknown,2026-10-13T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbicardservice.com,0.507,False,False,False,True,False,False,1,likely fake,0.23
+axisbank,axisbankbenefits.com,phishing_database,scam,,2026-12-17T09:49:34+00:00,axisbankbenefits.com,0.494,False,False,False,True,False,False,1,watch,0.412
+sbi,sbi life insurance company limited,crtsh,unknown,2026-09-30T09:21:45+00:00,2026-12-18T11:09:24+00:00,sbi life insurance company limited,0.493,False,False,False,True,False,False,1,watch,0.231
+sbi,"sbi remit co., ltd.",crtsh,unknown,2026-10-02T09:02:31+00:00,2026-12-18T11:09:24+00:00,", ltd.",0.49,False,False,True,False,False,False,1,watch,0.279
+axisbank,axisbankioclbenefits.com,phishing_database,scam,,2026-12-17T09:49:34+00:00,axisbankioclbenefits.com,0.483,False,False,False,True,False,False,1,watch,0.358
+sbi,spinesit.sbicardservice.com,crtsh,unknown,2026-10-13T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbicardservice.com,0.472,False,False,False,True,False,False,1,watch,0.25
+icici,icici lombard general insurance company limited,crtsh,unknown,2026-09-21T00:00:00+00:00,2026-12-18T11:09:24+00:00,icici lombard general insurance company limited,0.471,False,False,False,True,False,False,1,watch,0.306
+kotak,kotak mahindra life insurance company limited,crtsh,unknown,2026-09-28T00:00:00+00:00,2026-12-18T10:42:48+00:00,kotak mahindra life insurance company limited,0.47,False,False,False,True,False,False,1,watch,0.141
+sbi,spinepvt.sbicardservice.com,crtsh,unknown,2026-10-13T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbicardservice.com,0.467,False,False,False,True,False,False,1,watch,0.249
+sbi,www.spinesit.sbicardservice.com,crtsh,unknown,2026-10-13T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbicardservice.com,0.465,False,False,False,True,False,False,1,watch,0.231
+sbi,sbisech.cfd,phishing_database,scam,,2026-12-17T09:49:34+00:00,sbisech.cfd,0.463,True,False,False,False,False,False,1,watch,0.102
+sbi,www.spinepvt.sbicardservice.com,crtsh,unknown,2026-10-13T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbicardservice.com,0.46,False,False,False,True,False,False,1,watch,0.23
+sbi,spinetestinternal.sbicardservice.com,crtsh,unknown,2026-10-08T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbicardservice.com,0.456,False,False,False,True,False,False,1,watch,0.208
+hdfc,hdfcergo.work,crtsh,unknown,2026-10-06T00:00:00+00:00,2026-12-18T10:42:48+00:00,hdfcergo.work,0.453,True,False,False,False,False,False,1,watch,0.591
+sbi,ccm.sbi.life,crtsh,unknown,2026-09-29T09:21:25+00:00,2026-12-18T11:09:24+00:00,sbi.life,0.453,True,False,False,False,False,False,1,watch,0.087
+sbi,www.spinetestinternal.sbicardservice.com,crtsh,unknown,2026-10-08T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbicardservice.com,0.45,False,False,False,True,False,False,1,watch,0.196
+sbi,"sbi neotrade securities co., ltd.",crtsh,unknown,2026-10-05T11:52:39+00:00,2026-12-18T11:09:24+00:00,", ltd.",0.444,False,False,True,False,False,False,1,watch,0.206
+sbi,sbi cards and payment services limited,crtsh,unknown,2026-10-14T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbi cards and payment services limited,0.443,False,False,False,True,False,False,1,watch,0.205
+sbi,sbiseccg.cfd,phishing_database,scam,,2026-12-17T09:49:34+00:00,sbiseccg.cfd,0.443,True,False,False,False,False,False,1,watch,0.096
+sbi,sbiseccx.cfd,phishing_database,scam,,2026-12-17T09:49:34+00:00,sbiseccx.cfd,0.442,True,False,False,False,False,False,1,watch,0.096
+sbi,sbiseccn.cfd,phishing_database,scam,,2026-12-17T09:49:34+00:00,sbiseccn.cfd,0.441,True,False,False,False,False,False,1,watch,0.096
+icici,icicibank.leadportals.com,phishing_database,scam,,2026-12-17T09:49:34+00:00,leadportals.com,0.438,False,False,True,False,False,False,1,watch,0.417
+sbi,sbiseci.cfd,phishing_database,scam,,2026-12-17T09:49:34+00:00,sbiseci.cfd,0.437,True,False,False,False,False,False,1,watch,0.101
+sbi,spineprdinternal.sbicardservice.com,crtsh,unknown,2026-10-08T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbicardservice.com,0.436,False,False,False,True,False,False,1,watch,0.212
+sbi,sbisecj.cfd,phishing_database,scam,,2026-12-17T09:49:34+00:00,sbisecj.cfd,0.433,True,False,False,False,False,False,1,watch,0.1
+sbi,sbiseccf.cfd,phishing_database,scam,,2026-12-17T09:49:34+00:00,sbiseccf.cfd,0.433,True,False,False,False,False,False,1,watch,0.096
+sbi,ccm-p.sbi.life,crtsh,unknown,2026-09-23T07:36:30+00:00,2026-12-18T11:09:24+00:00,sbi.life,0.432,True,False,False,False,False,False,1,watch,0.078
+sbi,www.spineprdinternal.sbicardservice.com,crtsh,unknown,2026-10-08T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbicardservice.com,0.43,False,False,False,True,False,False,1,watch,0.199
+sbi,sbisecca.cfd,phishing_database,scam,,2026-12-17T09:49:34+00:00,sbisecca.cfd,0.429,True,False,False,False,False,False,1,watch,0.097
+sbi,sbisecck.cfd,phishing_database,scam,,2026-12-17T09:49:34+00:00,sbisecck.cfd,0.429,True,False,False,False,False,False,1,watch,0.097
+sbi,sbiseccd.cfd,phishing_database,scam,,2026-12-17T09:49:34+00:00,sbiseccd.cfd,0.427,True,False,False,False,False,False,1,watch,0.097
+sbi,"sbi shinsei trust & banking co., ltd.",crtsh,unknown,2026-09-28T00:00:00+00:00,2026-12-18T11:09:24+00:00,", ltd.",0.426,False,False,True,False,False,False,1,watch,0.195
+sbi,sbisecp.cfd,phishing_database,scam,,2026-12-17T09:49:34+00:00,sbisecp.cfd,0.425,True,False,False,False,False,False,1,watch,0.1
+sbi,sbiferi.co.jp,crtsh,unknown,2026-09-28T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbiferi.co.jp,0.422,False,False,False,False,True,False,1,watch,0.189
+sbi,sbiseccl.cfd,phishing_database,scam,,2026-12-17T09:49:34+00:00,sbiseccl.cfd,0.42,True,False,False,False,False,False,1,watch,0.096
+indiapost,gov-indiapost.sbs,phishing_database,scam,,2026-12-17T09:49:34+00:00,gov-indiapost.sbs,0.385,True,False,False,False,False,False,1,watch,0.3
+paytm,paytm.heka-karya.com,phishing_database,scam,,2026-12-17T09:49:34+00:00,heka-karya.com,0.385,False,False,True,False,False,False,1,watch,0.296
+sbi,sbiseccs.cfd,phishing_database,scam,,2026-12-17T09:49:34+00:00,sbiseccs.cfd,0.365,True,False,False,False,False,False,1,watch,0.097
+icici,icicilbank.sbs,phishing_database,scam,,2026-12-17T09:49:34+00:00,icicilbank.sbs,0.353,True,False,False,False,False,False,1,watch,0.278
+icici,www.icici-bank.info,crtsh,unknown,2026-09-22T04:06:46+00:00,2026-12-18T11:09:24+00:00,icici-bank.info,0.344,True,False,False,False,False,False,1,watch,0.191
+indiapost,indiapostnews.cc,phishing_database,scam,,2026-12-17T09:49:34+00:00,indiapostnews.cc,0.333,True,False,False,False,False,False,1,watch,0.279
+paytm,internetbanking-paytmbank.com,phishing_database,scam,,2026-12-17T09:49:34+00:00,internetbanking-paytmbank.com,0.325,False,False,False,True,False,False,1,watch,0.516
+icici,icicibankb.top,phishing_database,scam,,2026-12-17T09:49:34+00:00,icicibankb.top,0.321,True,False,False,False,False,False,1,watch,0.538
+sbi,cob-diva.sbishinseibank.co.jp,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbishinseibank.co.jp,0.293,False,False,False,False,True,False,1,watch,0.039
+sbi,splus.sbishinseibank.co.jp,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbishinseibank.co.jp,0.286,False,False,False,False,True,False,1,watch,0.044
+sbi,diva.sbishinseibank.co.jp,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbishinseibank.co.jp,0.271,False,False,False,False,True,False,1,watch,0.045
+sbi,sbishinseibank.co.jp,crtsh,unknown,2026-09-28T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbishinseibank.co.jp,0.27,False,False,False,False,True,False,1,watch,0.084
+sbi,smetrics.sbishinseibank.co.jp,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbishinseibank.co.jp,0.252,False,False,False,False,True,False,1,watch,0.039
+hdfc,hdfcbank.speedynet.in,phishing_database,scam,,2026-12-17T09:49:34+00:00,speedynet.in,0.247,False,False,True,False,False,False,1,watch,0.399
+kotak,ksdb1.kotakseconline.com,crtsh,unknown,2026-10-21T00:00:00+00:00,2026-12-18T10:42:48+00:00,kotakseconline.com,0.713,False,False,False,False,False,False,0,watch,0.224
+hdfc,api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.691,False,False,False,False,False,False,0,brand's own servers? (check),0.628
+kotak,www.ksdb1.kotakseconline.com,crtsh,unknown,2026-10-21T00:00:00+00:00,2026-12-18T10:42:48+00:00,kotakseconline.com,0.684,False,False,False,False,False,False,0,watch,0.202
+hdfc,instaprl.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.663,False,False,False,False,False,False,0,brand's own servers? (check),0.376
+hdfc,xirr.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.66,False,False,False,False,False,False,0,brand's own servers? (check),0.427
+hdfc,mf.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.659,False,False,False,False,False,False,0,brand's own servers? (check),0.489
+hdfc,customer.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.65,False,False,False,False,False,False,0,brand's own servers? (check),0.37
+kotak,kotaklifeinsurance.com,crtsh,unknown,2026-09-28T00:00:00+00:00,2026-12-18T10:42:48+00:00,kotaklifeinsurance.com,0.647,False,False,False,False,False,False,0,watch,0.567
+hdfc,hdfconline.co,phishing_database,scam,,2026-12-17T09:49:34+00:00,hdfconline.co,0.645,False,False,False,False,False,False,0,watch,0.154
+hdfc,nucleus.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.641,False,False,False,False,False,False,0,brand's own servers? (check),0.377
+hdfc,dpuat.hdfcsky.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,hdfcsky.com,0.636,False,False,False,False,False,False,0,watch,0.139
+hdfc,e2e.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.635,False,False,False,False,False,False,0,brand's own servers? (check),0.455
+hdfc,instainsure.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.633,False,False,False,False,False,False,0,brand's own servers? (check),0.355
+hdfc,mist.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.63,False,False,False,False,False,False,0,brand's own servers? (check),0.45
+hdfc,ilearn.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.614,False,False,False,False,False,False,0,brand's own servers? (check),0.378
+hdfc,attribution.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.614,False,False,False,False,False,False,0,brand's own servers? (check),0.31
+hdfc,pasa.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.611,False,False,False,False,False,False,0,brand's own servers? (check),0.434
+hdfc,la.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.608,False,False,False,False,False,False,0,brand's own servers? (check),0.493
+hdfc,avatar.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.604,False,False,False,False,False,False,0,brand's own servers? (check),0.382
+hdfc,pasacalculator.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.604,False,False,False,False,False,False,0,brand's own servers? (check),0.284
+sbi,sbi-us.com,phishing_database,scam,,2026-12-17T09:49:34+00:00,sbi-us.com,0.604,False,False,False,False,False,False,0,watch,0.107
+sbi,bk.dev.sbi-shinsei.com,crtsh,unknown,2026-09-28T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbi-shinsei.com,0.603,False,False,False,False,False,False,0,brand's own servers? (check),0.06
+sbi,bk2.dev.sbi-shinsei.com,crtsh,unknown,2026-09-28T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbi-shinsei.com,0.603,False,False,False,False,False,False,0,brand's own servers? (check),0.057
+hdfc,lifeai.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.595,False,False,False,False,False,False,0,brand's own servers? (check),0.451
+hdfc,war.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.586,False,False,False,False,False,False,0,brand's own servers? (check),0.466
+sbi,sbipayments.com,crtsh,unknown,2026-09-30T13:36:00+00:00,2026-12-18T11:09:24+00:00,sbipayments.com,0.581,False,False,False,False,False,False,0,watch,0.087
+icici,icici-infotech.com,crtsh,unknown,2026-10-06T12:14:40+00:00,2026-12-18T11:09:24+00:00,icici-infotech.com,0.561,False,False,False,False,False,False,0,watch,0.186
+hdfc,1xdesignsystem.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.559,False,False,False,False,False,False,0,brand's own servers? (check),0.275
+hdfc,hdfc pension fund management limited,crtsh,unknown,2026-10-06T00:00:00+00:00,2026-12-18T10:42:48+00:00,hdfc pension fund management limited,0.536,False,False,False,False,False,False,0,watch,0.273
+sbi,sbiglobal.net,phishing_database,scam,,2026-12-17T09:49:34+00:00,sbiglobal.net,0.534,False,False,False,False,False,False,0,watch,0.077
+icici,icici-it.com,crtsh,unknown,2026-09-29T06:11:45+00:00,2026-12-18T11:09:24+00:00,icici-it.com,0.532,False,False,False,False,False,False,0,watch,0.271
+hdfc,www.dpuat.hdfcsky.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,hdfcsky.com,0.522,False,False,False,False,False,False,0,watch,0.124
+hdfc,groupbussiness.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.518,False,False,False,False,False,False,0,brand's own servers? (check),0.284
+sbi,sbindi.com,phishing_database,scam,,2026-12-17T09:49:34+00:00,sbindi.com,0.517,False,False,False,False,False,False,0,watch,0.129
+icici,icici-pru.com,crtsh,unknown,2026-09-26T20:21:35+00:00,2026-12-18T11:09:24+00:00,icici-pru.com,0.512,False,False,False,False,False,False,0,watch,0.239
+sbi,sbi payment services private limited,crtsh,unknown,2026-09-30T13:36:00+00:00,2026-12-18T11:09:24+00:00,sbi payment services private limited,0.493,False,False,False,False,False,False,0,watch,0.199
+sbi,qd-test.sbineotrade.jp,crtsh,unknown,2026-10-05T11:46:41+00:00,2026-12-18T11:09:24+00:00,sbineotrade.jp,0.486,False,False,False,False,False,False,0,watch,0.037
+sbi,sbi factors limited,crtsh,unknown,2026-10-05T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbi factors limited,0.482,False,False,False,False,False,False,0,watch,0.274
+paytm,paytmpayments.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T11:09:24+00:00,paytmpayments.com,0.481,False,False,False,False,False,False,0,watch,0.278
+icici,iciciphone.com,phishing_database,scam,,2026-12-17T09:49:34+00:00,iciciphone.com,0.472,False,False,False,False,False,False,0,watch,0.309
+kotak,idam.kotakapis.co.in,crtsh,unknown,2026-09-28T00:00:00+00:00,2026-12-18T10:42:48+00:00,kotakapis.co.in,0.463,False,False,False,False,False,False,0,watch,0.099
+kotak,kotak securities ltd.,crtsh,unknown,2026-10-21T00:00:00+00:00,2026-12-18T10:42:48+00:00,kotak securities ltd.,0.461,False,False,False,False,False,False,0,watch,0.552
+sbi,ebisutestcustweb.sbineotrade.jp,crtsh,unknown,2026-10-05T11:25:48+00:00,2026-12-18T11:09:24+00:00,sbineotrade.jp,0.461,False,False,False,False,False,False,0,watch,0.03
+icici,www.icici-it.com,crtsh,unknown,2026-09-29T06:11:45+00:00,2026-12-18T11:09:24+00:00,icici-it.com,0.452,False,False,False,False,False,False,0,watch,0.181
+kotak,uat.idam.kotakapis.co.in,crtsh,unknown,2026-09-28T00:00:00+00:00,2026-12-18T10:42:48+00:00,kotakapis.co.in,0.445,False,False,False,False,False,False,0,watch,0.088
+hdfc,hdfc securities limited,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,hdfc securities limited,0.442,False,False,False,False,False,False,0,watch,0.11
+sbi,ebisustgcustweb.sbineotrade.jp,crtsh,unknown,2026-10-05T11:30:49+00:00,2026-12-18T11:09:24+00:00,sbineotrade.jp,0.437,False,False,False,False,False,False,0,watch,0.03
+paytm,paytm payments services limited,crtsh,unknown,2026-10-07T00:00:00+00:00,2026-12-18T11:09:24+00:00,paytm payments services limited,0.435,False,False,False,False,False,False,0,watch,0.249
+kotak,ksemailarchive.kotaksecurities.in,crtsh,unknown,2026-09-27T00:00:00+00:00,2026-12-18T10:42:48+00:00,kotaksecurities.in,0.434,False,False,False,False,False,False,0,watch,0.513
+kotak,ksemailarchive1.kotaksecurities.in,crtsh,unknown,2026-09-27T00:00:00+00:00,2026-12-18T10:42:48+00:00,kotaksecurities.in,0.434,False,False,False,False,False,False,0,watch,0.504
+kotak,ksemailarchive2.kotaksecurities.in,crtsh,unknown,2026-09-27T00:00:00+00:00,2026-12-18T10:42:48+00:00,kotaksecurities.in,0.434,False,False,False,False,False,False,0,watch,0.502
+kotak,ksemailarchive3.kotaksecurities.in,crtsh,unknown,2026-09-27T00:00:00+00:00,2026-12-18T10:42:48+00:00,kotaksecurities.in,0.434,False,False,False,False,False,False,0,watch,0.501
+kotak,kotak mahindra pension fund limited,crtsh,unknown,2026-10-17T00:00:00+00:00,2026-12-18T10:42:48+00:00,kotak mahindra pension fund limited,0.434,False,False,False,False,False,False,0,watch,0.139
+hdfc,creditmart.api-hdfclife.com,crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T10:42:48+00:00,api-hdfclife.com,0.43,False,False,False,False,False,False,0,brand's own servers? (check),0.324
+kotak,www.uat.idam.kotakapis.co.in,crtsh,unknown,2026-09-28T00:00:00+00:00,2026-12-18T10:42:48+00:00,kotakapis.co.in,0.422,False,False,False,False,False,False,0,watch,0.081
+sbi,qd.sbineotrade.jp,crtsh,unknown,2026-10-05T11:52:39+00:00,2026-12-18T11:09:24+00:00,sbineotrade.jp,0.42,False,False,False,False,False,False,0,watch,0.043
+sbi,sbi.mx,phishing_database,scam,,2026-12-17T09:49:34+00:00,sbi.mx,0.406,False,False,False,False,False,False,0,watch,0.215
+sbi,"sbi shinsei bank, limited",crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T11:09:24+00:00,"sbi shinsei bank, limited",0.381,False,False,False,False,False,False,0,watch,0.263
+sbi,sbifactors.in,crtsh,unknown,2026-10-05T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbifactors.in,0.381,False,False,False,False,False,False,0,watch,0.088
+kotak,digital-uat.kotakprime.in,crtsh,unknown,2026-09-24T00:00:00+00:00,2026-12-18T10:42:48+00:00,kotakprime.in,0.376,False,False,False,False,False,False,0,watch,0.079
+hdfc,hdfc bank limited,crtsh,unknown,2026-10-17T00:00:00+00:00,2026-12-18T10:42:48+00:00,hdfc bank limited,0.374,False,False,False,False,False,False,0,watch,0.147
+kotak,www.digital-uat.kotakprime.in,crtsh,unknown,2026-09-24T00:00:00+00:00,2026-12-18T10:42:48+00:00,kotakprime.in,0.365,False,False,False,False,False,False,0,watch,0.073
+kotak,kotak mahindra prime ltd,crtsh,unknown,2026-09-24T00:00:00+00:00,2026-12-18T10:42:48+00:00,kotak mahindra prime ltd,0.363,False,False,False,False,False,False,0,watch,0.166
+phonepe,phonepe limited,crtsh,unknown,2026-10-23T18:09:10+00:00,2026-12-18T10:42:48+00:00,phonepe limited,0.356,False,False,False,False,False,False,0,watch,0.593
+icici,imap.icici-bank.com,crtsh,unknown,2026-09-22T00:00:00+00:00,2026-12-18T11:09:24+00:00,icici-bank.com,0.351,False,False,False,False,False,False,0,watch,0.347
+icici,icici bank limited,crtsh,unknown,2026-10-08T00:00:00+00:00,2026-12-18T11:09:24+00:00,icici bank limited,0.35,False,False,False,False,False,False,0,watch,0.278
+sbi,"sbi sumishin net bank, ltd.",crtsh,unknown,2026-10-01T00:00:00+00:00,2026-12-18T11:09:24+00:00,"sbi sumishin net bank, ltd.",0.349,False,False,False,False,False,False,0,watch,0.225
+sbi,sbi savings bank,crtsh,unknown,2026-09-28T00:00:00+00:00,2026-12-18T11:09:24+00:00,sbi savings bank,0.339,False,False,False,False,False,False,0,watch,0.281
+kotak,kotak mahindra bank ltd,crtsh,unknown,2026-10-23T00:00:00+00:00,2026-12-18T10:42:48+00:00,kotak mahindra bank ltd,0.332,False,False,False,False,False,False,0,watch,0.182
+icici,loan.icici-bank.com,crtsh,unknown,2026-09-28T00:00:00+00:00,2026-12-18T11:09:24+00:00,icici-bank.com,0.323,False,False,False,False,False,False,0,watch,0.349
+icici,comune.icici-bank.com,crtsh,unknown,2026-09-24T00:00:00+00:00,2026-12-18T11:09:24+00:00,icici-bank.com,0.323,False,False,False,False,False,False,0,watch,0.332
+paytm,boss.paytmpayments.in,crtsh,unknown,2026-10-07T00:00:00+00:00,2026-12-18T11:09:24+00:00,paytmpayments.in,0.311,False,False,False,False,False,False,0,watch,0.174
+axisbank,axisbanksplash.in,phishing_database,scam,,2026-12-17T09:49:34+00:00,axisbanksplash.in,0.297,False,False,False,False,False,False,0,watch,0.396

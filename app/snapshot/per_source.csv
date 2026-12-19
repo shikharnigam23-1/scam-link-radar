@@ -1,0 +1,7 @@
+label,source,pages,accuracy
+safe,official_india,41,0.976
+safe,tranco,94,0.947
+scam,openphish,38,0.895
+scam,phishing_database,10,0.8
+scam,phishstats,4,1.0
+scam,phishunt,79,0.924

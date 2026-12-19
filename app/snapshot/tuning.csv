@@ -1,0 +1,7 @@
+model,default_f1,tuned_f1,change,cv_f1,accuracy,precision,recall,best_settings
+SVM,0.929,0.941,0.012,0.963,0.944,0.975,0.908,"{'C': 1, 'class_weight': None}"
+Naive Bayes,0.902,0.932,0.03,0.934,0.936,0.975,0.893,{'alpha': 0.1}
+KNN,0.912,0.921,0.009,0.926,0.925,0.951,0.893,"{'n_neighbors': 5, 'weights': 'distance'}"
+ANN (MLP),0.912,0.915,0.003,0.941,0.921,0.974,0.863,"{'alpha': 0.0001, 'hidden_layer_sizes': (100,)}"
+Random Forest,0.877,0.89,0.013,0.922,0.895,0.919,0.863,"{'max_depth': None, 'n_estimators': 500}"
+Decision Tree,0.862,0.876,0.014,0.852,0.88,0.89,0.863,"{'max_depth': None, 'min_samples_leaf': 1}"

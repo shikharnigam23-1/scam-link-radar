@@ -1,0 +1,18 @@
+{
+  "scam_pages": 653,
+  "k": 8,
+  "best_k_silhouette": 8,
+  "copycat_pages": 6,
+  "copycat_threshold": 0.3,
+  "confirmed_fake_domains": 71,
+  "catch_url_only": 0.254,
+  "catch_red_flags": 0.521,
+  "catch_combined": 0.577,
+  "crtsh_names": 139,
+  "crtsh_registered_domains": 55,
+  "crtsh_likely_fake": 14,
+  "brand_own_servers": [
+    "api-hdfclife.com",
+    "sbi-shinsei.com"
+  ]
+}

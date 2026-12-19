@@ -1,0 +1,37 @@
+features,model,accuracy,precision,recall,f1,seconds
+bow,Naive Bayes,0.827,0.835,0.809,0.822,0.0
+bow,KNN,0.868,0.887,0.84,0.863,0.0
+bow,Decision Tree,0.763,0.754,0.771,0.762,0.1
+bow,Random Forest,0.808,0.828,0.771,0.798,0.2
+bow,SVM,0.737,0.699,0.817,0.754,0.0
+bow,ANN (MLP),0.842,0.862,0.809,0.835,0.2
+tfidf,Naive Bayes,0.842,0.908,0.756,0.825,0.0
+tfidf,KNN,0.876,0.895,0.847,0.871,0.0
+tfidf,Decision Tree,0.722,0.705,0.748,0.726,0.1
+tfidf,Random Forest,0.808,0.812,0.794,0.803,0.2
+tfidf,SVM,0.853,0.897,0.794,0.842,0.0
+tfidf,ANN (MLP),0.85,0.96,0.725,0.826,0.2
+w2v,Naive Bayes,0.726,0.815,0.573,0.673,0.0
+w2v,KNN,0.835,0.931,0.718,0.81,0.0
+w2v,Decision Tree,0.759,0.786,0.702,0.742,0.1
+w2v,Random Forest,0.857,0.904,0.794,0.846,0.2
+w2v,SVM,0.823,0.856,0.771,0.811,0.1
+w2v,ANN (MLP),0.88,0.93,0.817,0.87,0.1
+fasttext,Naive Bayes,0.733,0.841,0.565,0.676,0.0
+fasttext,KNN,0.827,0.929,0.702,0.8,0.0
+fasttext,Decision Tree,0.774,0.803,0.718,0.758,0.1
+fasttext,Random Forest,0.85,0.876,0.809,0.841,0.2
+fasttext,SVM,0.85,0.882,0.802,0.84,0.2
+fasttext,ANN (MLP),0.835,0.878,0.771,0.821,0.0
+url,Naive Bayes,0.865,0.936,0.779,0.85,0.0
+url,KNN,0.883,0.931,0.824,0.874,0.0
+url,Decision Tree,0.85,0.889,0.794,0.839,0.0
+url,Random Forest,0.883,0.946,0.809,0.872,0.2
+url,SVM,0.932,0.952,0.908,0.93,0.0
+url,ANN (MLP),0.88,0.946,0.802,0.868,0.2
+tfidf+url,Naive Bayes,0.91,0.965,0.847,0.902,0.0
+tfidf+url,KNN,0.917,0.958,0.87,0.912,0.0
+tfidf+url,Decision Tree,0.865,0.868,0.855,0.862,0.1
+tfidf+url,Random Forest,0.883,0.91,0.847,0.877,0.2
+tfidf+url,SVM,0.932,0.967,0.893,0.929,0.0
+tfidf+url,ANN (MLP),0.917,0.958,0.87,0.912,0.9

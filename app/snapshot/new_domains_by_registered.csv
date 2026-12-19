@@ -1,0 +1,56 @@
+reg_domain,brand,names,example,red_flags,url_scam_score,brand_similarity,verdict
+icici-prudential-asset-management-company-enterprise-account.workers.dev,icici,1,icici-prudential-asset-management-company-enterprise-account.workers.dev,3,0.544,0.075,likely fake
+openbank.workers.dev,icici,1,handle-icici-enach-webhook.openbank.workers.dev,3,0.487,0.104,likely fake
+kotak-keberuntungan-matematika--bilangan-bulat--1.pages.dev,kotak,1,kotak-keberuntungan-matematika--bilangan-bulat--1.pages.dev,2,0.63,0.073,likely fake
+icicibankltd.com,icici,2,mumdc2-ibg-panorama-sec-pa-200.icicibankltd.com,2,0.514,0.234,likely fake
+icici-games-yono.club,icici,1,icici-games-yono.club,2,0.43,0.136,likely fake
+api-hdfclife.com,hdfc,50,microservices-apigtw-prod.api-hdfclife.com,1,0.752,0.628,brand's own servers? (check)
+kotakneo.online,kotak,1,kotakneo.online,1,0.697,0.173,likely fake
+", ltd.",sbi,4,"sbi financial and economic research institute co., ltd.",1,0.638,0.279,likely fake
+icici-2pf.pages.dev,icici,1,icici-2pf.pages.dev,1,0.638,0.156,likely fake
+apps-hdfclife.com,hdfc,1,ne-docs-m.apps-hdfclife.com,1,0.617,0.287,likely fake
+sbi-shinsei.com,sbi,4,dev-splus.sbi-shinsei.com,1,0.603,0.06,brand's own servers? (check)
+hdfc asset management company limited,hdfc,1,hdfc asset management company limited,1,0.547,0.084,likely fake
+hdfc ergo general insurance company limited,hdfc,1,hdfc ergo general insurance company limited,1,0.538,0.11,likely fake
+hdfc life insurance company ltd,hdfc,1,hdfc life insurance company ltd,1,0.521,0.14,likely fake
+sbicardservice.com,sbi,10,spineapi.sbicardservice.com,1,0.517,0.25,likely fake
+hdfc life insurance company limited,hdfc,1,hdfc life insurance company limited,1,0.508,0.133,likely fake
+sbi life insurance company limited,sbi,1,sbi life insurance company limited,1,0.493,0.231,watch
+icici lombard general insurance company limited,icici,1,icici lombard general insurance company limited,1,0.471,0.306,watch
+kotak mahindra life insurance company limited,kotak,1,kotak mahindra life insurance company limited,1,0.47,0.141,watch
+hdfcergo.work,hdfc,1,hdfcergo.work,1,0.453,0.591,watch
+sbi.life,sbi,2,ccm.sbi.life,1,0.453,0.087,watch
+sbi cards and payment services limited,sbi,1,sbi cards and payment services limited,1,0.443,0.205,watch
+sbiferi.co.jp,sbi,1,sbiferi.co.jp,1,0.422,0.189,watch
+icici-bank.info,icici,1,www.icici-bank.info,1,0.344,0.191,watch
+sbishinseibank.co.jp,sbi,5,cob-diva.sbishinseibank.co.jp,1,0.293,0.084,watch
+kotakseconline.com,kotak,2,ksdb1.kotakseconline.com,0,0.713,0.224,watch
+kotaklifeinsurance.com,kotak,1,kotaklifeinsurance.com,0,0.647,0.567,watch
+hdfcsky.com,hdfc,2,dpuat.hdfcsky.com,0,0.636,0.139,watch
+sbipayments.com,sbi,1,sbipayments.com,0,0.581,0.087,watch
+icici-infotech.com,icici,1,icici-infotech.com,0,0.561,0.186,watch
+hdfc pension fund management limited,hdfc,1,hdfc pension fund management limited,0,0.536,0.273,watch
+icici-it.com,icici,2,icici-it.com,0,0.532,0.271,watch
+icici-pru.com,icici,1,icici-pru.com,0,0.512,0.239,watch
+sbi payment services private limited,sbi,1,sbi payment services private limited,0,0.493,0.199,watch
+sbineotrade.jp,sbi,4,qd-test.sbineotrade.jp,0,0.486,0.043,watch
+sbi factors limited,sbi,1,sbi factors limited,0,0.482,0.274,watch
+paytmpayments.com,paytm,1,paytmpayments.com,0,0.481,0.278,watch
+kotakapis.co.in,kotak,3,idam.kotakapis.co.in,0,0.463,0.099,watch
+kotak securities ltd.,kotak,1,kotak securities ltd.,0,0.461,0.552,watch
+hdfc securities limited,hdfc,1,hdfc securities limited,0,0.442,0.11,watch
+paytm payments services limited,paytm,1,paytm payments services limited,0,0.435,0.249,watch
+kotak mahindra pension fund limited,kotak,1,kotak mahindra pension fund limited,0,0.434,0.139,watch
+kotaksecurities.in,kotak,4,ksemailarchive.kotaksecurities.in,0,0.434,0.513,watch
+"sbi shinsei bank, limited",sbi,1,"sbi shinsei bank, limited",0,0.381,0.263,watch
+sbifactors.in,sbi,1,sbifactors.in,0,0.381,0.088,watch
+kotakprime.in,kotak,2,digital-uat.kotakprime.in,0,0.376,0.079,watch
+hdfc bank limited,hdfc,1,hdfc bank limited,0,0.374,0.147,watch
+kotak mahindra prime ltd,kotak,1,kotak mahindra prime ltd,0,0.363,0.166,watch
+phonepe limited,phonepe,1,phonepe limited,0,0.356,0.593,watch
+icici-bank.com,icici,3,imap.icici-bank.com,0,0.351,0.349,watch
+icici bank limited,icici,1,icici bank limited,0,0.35,0.278,watch
+"sbi sumishin net bank, ltd.",sbi,1,"sbi sumishin net bank, ltd.",0,0.349,0.225,watch
+sbi savings bank,sbi,1,sbi savings bank,0,0.339,0.281,watch
+kotak mahindra bank ltd,kotak,1,kotak mahindra bank ltd,0,0.332,0.182,watch
+paytmpayments.in,paytm,1,boss.paytmpayments.in,0,0.311,0.174,watch

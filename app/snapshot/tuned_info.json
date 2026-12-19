@@ -1,0 +1,17 @@
+{
+  "model": "SVM",
+  "vectoriser_settings": {
+    "features__text__max_features": "10000",
+    "features__text__min_df": "3",
+    "features__text__ngram_range": "(1, 2)",
+    "features__url__ngram_range": "(2, 6)"
+  },
+  "model_settings": {
+    "C": "1",
+    "class_weight": "None"
+  },
+  "cv_f1": 0.963,
+  "test_f1": 0.941,
+  "test_accuracy": 0.944,
+  "test_recall": 0.908
+}
