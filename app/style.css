@@ -1,0 +1,219 @@
+/* Scam Link Radar dashboard styles, copied from the approved prototype (docs/prototype/index.html).
+   The theme colours (--bg, --ink ...) are set by app.py for the chosen theme: Black glass or White. */
+
+/* ---------- Base: page, fonts, hide Streamlit's own chrome ---------- */
+html, body, .stApp, [data-testid="stAppViewContainer"] {background: var(--bg) !important; color: var(--ink);}
+.stApp {font: 500 14px/1.5 Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; letter-spacing: -.011em;}
+.stApp p, .stApp li, .stApp label, .stApp td, .stApp th, .stApp input, .stApp textarea, .stApp button {font-family: Inter, system-ui, sans-serif;}
+#MainMenu, footer, [data-testid="stToolbar"], [data-testid="stDecoration"], [data-testid="stStatusWidget"] {display: none !important;}
+header[data-testid="stHeader"] {background: transparent !important; height: 0;}
+[data-testid="stMainBlockContainer"], .block-container {padding: 22px 28px 60px !important; max-width: 1320px;}
+.stApp:before {content: ""; position: fixed; inset: -5%; z-index: 0; pointer-events: none;
+  background: radial-gradient(900px 600px at 78% -10%, var(--glow-a), transparent 65%),
+              radial-gradient(700px 500px at 10% 105%, var(--glow-b), transparent 65%),
+              radial-gradient(600px 500px at 50% 60%, var(--glow-c), transparent 70%);
+  animation: drift 26s cubic-bezier(.28,.11,.32,1) infinite alternate;}
+[data-testid="stAppViewContainer"] > * {position: relative; z-index: 1;}
+.mono {font-family: "JetBrains Mono", monospace !important; font-size: 12.5px;}
+.stApp h1, .stApp h2, .stApp h3 {color: var(--ink); letter-spacing: -.03em;}
+
+/* ---------- Sidebar: glass panel with the 6 tabs ---------- */
+[data-testid="stSidebar"] {background: transparent !important; border: 0 !important;}
+[data-testid="stSidebarContent"] {margin: 18px 0 18px 18px; width: calc(100% - 22px) !important; height: calc(100vh - 36px); border-radius: 22px;
+  background: var(--glass) !important; border: 1px solid var(--edge); backdrop-filter: blur(24px) saturate(150%);
+  -webkit-backdrop-filter: blur(24px) saturate(150%); box-shadow: var(--shadow);}
+[data-testid="stSidebarContent"] {padding: 6px 4px;}
+[data-testid="stSidebarHeader"] {height: 8px; min-height: 8px; padding: 0;}
+[data-testid="stSidebarUserContent"] {padding: 6px 12px 16px !important;}
+[data-testid="stSidebarCollapseButton"] button, [data-testid="stExpandSidebarButton"] {color: var(--mute) !important;}
+.logo {display: flex; align-items: center; gap: 11px; padding: 4px 8px 20px; border-bottom: 1px solid var(--edge); margin-bottom: 10px;}
+.logo b {font: 700 15px/1.1 Inter, sans-serif; letter-spacing: -.01em; color: var(--ink);}
+.logo small {display: block; color: var(--mute); font-size: 11.5px; font-weight: 600; margin-top: 3px;}
+.mini-radar {width: 34px; height: 34px; border-radius: 50%; flex: none; position: relative; overflow: hidden; border: 1px solid var(--edge-hi);
+  background: repeating-radial-gradient(circle, transparent 0 6px, var(--edge) 6px 7px);}
+.mini-radar:after {content: ""; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 0deg, var(--sweep), transparent 30%); animation: spin 3s linear infinite;}
+/* nav buttons (st.button with keys nav_*) */
+[data-testid="stSidebar"] [class*="st-key-nav_"] button {width: 100%; justify-content: flex-start; border: 0 !important; border-radius: 980px;
+  background: none !important; color: var(--mute) !important; padding: 9px 12px; min-height: 0; box-shadow: none !important;
+  transition: background .5s cubic-bezier(.28,.11,.32,1), color .3s;}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button p {font-weight: 700 !important; font-size: 13.5px !important;}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button:hover {color: var(--ink) !important;}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button[kind="primary"] {background: var(--glass-2) !important; color: var(--ink) !important; box-shadow: inset 0 0 0 1px var(--edge) !important;}
+[data-testid="stSidebar"] [class*="st-key-nav_"] {margin-bottom: -10px;}
+/* theme switch (two buttons) */
+[class*="st-key-theme_"] button {width: 100%; border-radius: 980px; border: 1px solid var(--edge) !important; background: var(--glass-2) !important; color: var(--mute) !important; min-height: 0; padding: 7px 4px;}
+[class*="st-key-theme_"] button p {font-weight: 700 !important; font-size: 12.5px !important;}
+[class*="st-key-theme_"] button[kind="primary"] {background: var(--blue) !important; color: #fff !important; border-color: transparent !important;}
+.side-foot {color: var(--faint); font-size: 11.5px; padding: 10px 8px 0;}
+.nav-ic {display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; margin-right: 8px; background: var(--glass-2); border: 1px solid var(--edge); font-style: normal;}
+
+/* ---------- Top bar (sticky, frosted, like Apple's nav) ---------- */
+.topbar {display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 18px; padding: 10px 4px;}
+.crumb {color: var(--mute); font-size: 12.5px; font-weight: 600;}
+.topbar h1 {font: 700 28px/1.2 Inter, sans-serif !important; letter-spacing: -.03em; margin: 2px 0 0 !important; padding: 0 !important; color: var(--ink);}
+.status {display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: var(--glass); border: 1px solid var(--edge);
+  font-size: 12.5px; font-weight: 700; color: var(--mute); backdrop-filter: blur(16px); white-space: nowrap;}
+.status:before {content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--green); animation: ping 2s infinite;}
+
+/* ---------- Cards and grids ---------- */
+.card {position: relative; border-radius: 20px; padding: 20px; background: var(--card-bg); border: 1px solid var(--edge);
+  backdrop-filter: blur(24px) saturate(150%); -webkit-backdrop-filter: blur(24px) saturate(150%); box-shadow: var(--shadow); overflow: hidden;
+  animation: enter 1s cubic-bezier(.16,1,.3,1) both; animation-delay: calc(var(--n, 0) * 70ms);
+  transition: transform .6s cubic-bezier(.16,1,.3,1), box-shadow .6s;}
+.card h3 {font: 600 16px/1.3 Inter, sans-serif !important; letter-spacing: -.02em; margin: 0 0 4px !important; padding: 0 !important; color: var(--ink);}
+.sub {color: var(--mute); font-size: 12.5px;}
+.grid {display: grid; gap: 18px;}
+.kpis {grid-template-columns: repeat(4, 1fr);}
+.two {grid-template-columns: 1.6fr 1fr;}
+.halves {grid-template-columns: 1fr 1fr;}
+.kpi {display: flex; justify-content: space-between; align-items: center; padding: 16px 18px;}
+.kpi .n {font: 700 28px/1.1 Inter, sans-serif; letter-spacing: -.03em; font-variant-numeric: tabular-nums; color: var(--ink);}
+.kpi .t {color: var(--mute); font-size: 12px; font-weight: 600; margin-bottom: 4px;}
+.kpi .ic {width: 42px; height: 42px; border-radius: 13px; display: grid; place-items: center; background: var(--blue); color: #fff; font-size: 17px; box-shadow: 0 8px 20px rgba(47,107,255,.35);}
+.kpi .ic.r {background: var(--red); box-shadow: 0 8px 20px rgba(255,77,97,.35);}
+.kpi .ic.g {background: var(--green); box-shadow: 0 8px 20px rgba(53,227,163,.3);}
+.kpi .ic.a {background: var(--amber); box-shadow: 0 8px 20px rgba(255,181,71,.3);}
+.kpi:hover, .member:hover {transform: translateY(-3px); box-shadow: var(--shadow-hi);}
+.red {color: var(--red) !important;} .green {color: var(--green) !important;} .amber {color: var(--amber) !important;} .blue {color: var(--blue-2) !important;}
+.note {color: var(--faint); font-size: 12px; margin-top: 10px;}
+.empty {padding: 26px; text-align: center; color: var(--mute); border: 1px dashed var(--edge-hi); border-radius: 16px; margin-top: 12px;}
+
+/* ---------- Hero and radar ---------- */
+.hero {display: grid; grid-template-columns: 1.35fr 1fr; gap: 26px; align-items: center; padding: 34px 36px; min-height: 360px;}
+.hero h2 {font: 700 clamp(34px, 4.2vw, 58px)/1.03 Inter, sans-serif !important; letter-spacing: -.045em; margin: 0 !important; padding: 0 !important; color: var(--ink);}
+.hero h2 .line2 {display: block;}
+.hero .wd {display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .06em;}
+.hero .wd > span {display: inline-block; transform: translateY(105%); animation: wordup 1.1s cubic-bezier(.16,1,.3,1) forwards; animation-delay: calc(var(--w) * 80ms + 250ms);}
+.hero .line2 .wd > span {background: linear-gradient(90deg, var(--ink) 0%, var(--blue-2) 40%, #bf5af2 60%, var(--ink) 100%); background-size: 250% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent; animation: wordup 1.1s cubic-bezier(.16,1,.3,1) forwards, sheen 9s linear 1.6s infinite;}
+.hero p {color: var(--mute); font-size: 15px; max-width: 52ch; margin-top: 16px; line-height: 1.6; opacity: 0; animation: fadeup 1s cubic-bezier(.16,1,.3,1) .9s forwards;}
+.chips {display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; opacity: 0; animation: fadeup 1s cubic-bezier(.16,1,.3,1) 1.05s forwards;}
+.chip {padding: 6px 12px; border-radius: 999px; border: 1px solid var(--edge); background: var(--glass-2); font-size: 12px; font-weight: 700; color: var(--mute);}
+.radar {position: relative; aspect-ratio: 1; border-radius: 50%; width: min(330px, 100%); justify-self: center; opacity: 0; animation: radarin 1.6s cubic-bezier(.16,1,.3,1) .4s forwards;
+  background: radial-gradient(circle, transparent 0 24.6%, var(--edge) 24.8% 25%, transparent 25.2% 49.6%, var(--edge) 49.8% 50%, transparent 50.2% 74.6%, var(--edge) 74.8% 75%, transparent 75.2% 99.2%, var(--edge-hi) 99.4% 100%);}
+.radar:before, .radar:after {content: ""; position: absolute; background: var(--edge);}
+.radar:before {left: 50%; top: 0; bottom: 0; width: 1px;} .radar:after {top: 50%; left: 0; right: 0; height: 1px;}
+.radar .beam {position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 0deg, var(--sweep), transparent 22%); animation: spin 4s linear infinite; z-index: 1;}
+.blip {position: absolute; width: 10px; height: 10px; margin: -5px; border-radius: 50%; z-index: 2; background: var(--red); opacity: 0; animation: blip 4s linear infinite; animation-delay: var(--d);}
+.blip.s {background: var(--green);}
+.blip span {position: absolute; left: 14px; top: -7px; white-space: nowrap; font: 500 10.5px "JetBrains Mono", monospace; color: var(--ink); opacity: .85;}
+
+/* ---------- Team ---------- */
+.team-h {display: flex; align-items: baseline; justify-content: space-between; margin: 26px 2px 12px;}
+.team-h h3 {font: 700 17px Inter, sans-serif !important; margin: 0 !important; padding: 0 !important; color: var(--ink);}
+.members {grid-template-columns: repeat(3, 1fr);}
+.member {display: flex; align-items: center; gap: 14px; padding: 16px; animation-delay: calc(var(--i) * 70ms + 200ms);}
+.av {width: 48px; height: 48px; border-radius: 16px; flex: none; display: grid; place-items: center; font: 700 16px Inter, sans-serif; color: #fff;
+  background: linear-gradient(135deg, var(--c1), var(--c2)); box-shadow: 0 8px 22px -6px var(--c1);}
+.member .nm {font-weight: 800; font-size: 15px; color: var(--ink);}
+.roll {font: 500 12px "JetBrains Mono", monospace; color: var(--mute);}
+
+/* ---------- Tables, meters, bars, pills ---------- */
+.card table {width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; color: var(--ink);}
+.card th {color: var(--faint); font-weight: 700; font-size: 12px; text-align: left; padding: 10px; border-bottom: 1px solid var(--edge); background: none;}
+.card td {padding: 11px 10px; border: 0 !important; border-bottom: 1px solid var(--edge) !important; vertical-align: middle; white-space: nowrap;}
+.card th {border: 0 !important; border-bottom: 1px solid var(--edge) !important;}
+.card table {border: 0 !important;}
+.card tr {background: none !important;}
+.card tbody tr {animation: rowin .7s cubic-bezier(.16,1,.3,1) both; animation-delay: calc(var(--r, 0) * 45ms + 250ms);}
+.urlcell {max-width: 190px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;}
+.score {display: flex; align-items: center; gap: 8px; font-variant-numeric: tabular-nums;}
+.meter {flex: none; width: 54px; height: 6px; border-radius: 9px; background: var(--track); overflow: hidden;}
+.meter i, .bar i {display: block; height: 100%; border-radius: 9px; transform-origin: left; animation: grow 1.1s cubic-bezier(.16,1,.3,1) both; animation-delay: .35s;}
+.pill {display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 800; white-space: nowrap;}
+.p-r {background: color-mix(in srgb, var(--red) 16%, transparent); color: var(--red);}
+.p-a {background: color-mix(in srgb, var(--amber) 18%, transparent); color: var(--amber);}
+.p-g {background: color-mix(in srgb, var(--green) 16%, transparent); color: var(--green);}
+.rows .row {display: grid; grid-template-columns: 150px 1fr 52px; gap: 12px; align-items: center; margin: 11px 0; font-weight: 700; font-size: 13px; color: var(--ink);}
+.bar {height: 10px; border-radius: 9px; background: var(--track); overflow: hidden;}
+.bar i {background: linear-gradient(90deg, var(--blue), var(--blue-2));}
+.bar i.hot {background: linear-gradient(90deg, var(--red), #ff8a5c);}
+.bar i.ok {background: linear-gradient(90deg, var(--green), #7af0c4);}
+.flags {display: flex; gap: 6px; flex-wrap: wrap;}
+.flag {font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 8px; background: var(--glass-2); border: 1px solid var(--edge); color: var(--mute);}
+.cm {display: grid; grid-template-columns: auto 1fr 1fr; gap: 8px; align-items: center; text-align: center; margin-top: 10px;}
+.cm .c {padding: 22px 0; border-radius: 14px; font: 800 24px Inter, sans-serif; color: var(--ink);}
+.cm .lbl {font-size: 12px; color: var(--mute); font-weight: 700;}
+.figs img {width: 100%; border-radius: 12px; background: #fff; margin-top: 10px;}
+
+/* ---------- Check a link ---------- */
+.verdict {display: grid; grid-template-columns: 190px 1fr; gap: 24px; align-items: center;}
+.gauge {position: relative; width: 180px; height: 180px;}
+.gauge svg {transform: rotate(-90deg);}
+.gauge .arc {stroke-dasharray: 477.5; stroke-dashoffset: 477.5; animation: arc 1.3s cubic-bezier(.16,1,.3,1) .2s forwards;}
+.gauge .val {position: absolute; inset: 0; display: grid; place-items: center; text-align: center;}
+.gauge .val b {font: 800 36px/1 Inter, sans-serif; letter-spacing: -.03em; color: var(--ink);}
+.gauge .val small {display: block; color: var(--mute); font-size: 11.5px; font-weight: 700; margin-top: 4px;}
+.reasons {list-style: none; padding: 0 !important; display: grid; gap: 8px; margin-top: 12px !important;}
+.reasons li {display: flex; gap: 10px; align-items: flex-start; font-size: 13.5px; color: var(--ink); margin: 0 !important;}
+.reasons li:before {content: ""; flex: none; width: 7px; height: 7px; border-radius: 50%; background: var(--red); margin-top: 7px;}
+.reasons li.good:before {background: var(--green);}
+.hl {font-size: 15.5px; line-height: 2.15; margin-top: 8px; color: var(--ink);}
+.w {padding: 2px 5px; border-radius: 6px; animation: wordc .5s ease forwards; animation-delay: calc(.6s + var(--k) * 40ms); background: transparent;}
+.legend {display: flex; gap: 16px; align-items: center; margin-top: 12px; font-size: 12px; color: var(--mute); font-weight: 600; flex-wrap: wrap;}
+.legend span {display: flex; align-items: center; gap: 6px;} .legend i {width: 30px; height: 10px; border-radius: 4px;}
+/* Streamlit inputs and buttons in the main area, styled like the prototype */
+.stTextInput input, .stTextArea textarea {border-radius: 14px !important; border: 1px solid var(--edge-hi) !important; background: var(--field) !important;
+  color: var(--ink) !important; font: 500 13.5px "JetBrains Mono", monospace !important; padding: 12px 14px !important;}
+.stTextInput label p, .stTextArea label p, .stToggle label p, .stRadio label p {color: var(--mute) !important; font-weight: 600 !important;}
+[data-testid="stMain"] .stButton button, [data-testid="stMain"] .stFormSubmitButton button {border-radius: 980px; border: 0; background: var(--blue); color: #fff; font-weight: 800; padding: 8px 26px;
+  box-shadow: 0 10px 26px rgba(47,107,255,.35); transition: transform .15s, filter .2s;}
+[data-testid="stMain"] .stButton button p {font-weight: 800 !important;}
+[data-testid="stMain"] .stButton button:hover {filter: brightness(1.08); color: #fff;}
+[data-testid="stMain"] .stButton button:active {transform: scale(.97);}
+[data-testid="stMain"] .stButton button[kind="secondary"] {background: var(--glass-2); color: var(--ink); border: 1px solid var(--edge); box-shadow: none;}
+[data-testid="stForm"] {border: 0; padding: 0;}
+.stTabs [data-baseweb="tab"] p {color: var(--mute); font-weight: 700;}
+
+/* ---------- Game (projector side) ---------- */
+.vs {display: grid; grid-template-columns: 1fr auto 1fr; align-items: end; text-align: center; gap: 10px; margin: 16px 0 8px;}
+.vs b {display: block; font: 700 52px/1 Inter, sans-serif; letter-spacing: -.04em; font-variant-numeric: tabular-nums;}
+.vs small {color: var(--mute); font-weight: 700; font-size: 12px;}
+.vs .x {font: 700 13px Inter, sans-serif; color: var(--faint); padding-bottom: 22px;}
+.splitbar {display: flex; height: 14px; border-radius: 9px; overflow: hidden; background: var(--track); margin-top: 6px;}
+.splitbar i {display: block; height: 100%;} .sf {background: var(--red);} .sr {background: var(--green);}
+.splitlbl {display: flex; justify-content: space-between; font-size: 12px; font-weight: 800; margin-top: 6px;}
+.lb {list-style: none; padding: 0 !important; margin: 10px 0 0 !important; display: grid; gap: 6px; counter-reset: lb;}
+.lb li {display: grid; grid-template-columns: 28px 1fr auto; gap: 10px; align-items: center; padding: 8px 10px; border-radius: 12px; background: var(--glass-2);
+  border: 1px solid var(--edge); font-weight: 700; color: var(--ink); margin: 0 !important; animation: rowin .6s cubic-bezier(.16,1,.3,1) both; animation-delay: calc(var(--r) * 50ms);}
+.lb li b.rk {width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: var(--blue); color: #fff; font-size: 12px;}
+.lb li span.pt {font-variant-numeric: tabular-nums; color: var(--mute);}
+.tips {list-style: none; padding: 0 !important; display: grid; gap: 12px; margin-top: 12px !important;}
+.tips li {display: flex; gap: 12px; align-items: flex-start; margin: 0 !important;}
+.tips i {flex: none; width: 34px; height: 34px; border-radius: 11px; display: grid; place-items: center; background: var(--glass-2); border: 1px solid var(--edge); font-style: normal;}
+.tips b {display: block; font-size: 13.5px; color: var(--ink);} .tips span {color: var(--mute); font-size: 12.5px;}
+.qrbox {display: flex; gap: 16px; align-items: center;}
+.qrbox svg, .qrbox img {width: 112px; height: 112px; border-radius: 12px; padding: 8px; background: #fff; flex: none;}
+iframe {border-radius: 20px;}
+
+/* ---------- Motion keyframes ---------- */
+@keyframes spin {to {transform: rotate(360deg);}}
+@keyframes ping {0% {box-shadow: 0 0 0 0 color-mix(in srgb, var(--green) 70%, transparent);} 80%, 100% {box-shadow: 0 0 0 9px transparent;}}
+@keyframes blip {0% {opacity: 0; transform: scale(.4);} 4% {opacity: 1; transform: scale(1.25);} 12% {opacity: 1; transform: scale(1);} 90%, 100% {opacity: 0;}}
+@keyframes enter {from {opacity: 0; transform: translateY(28px) scale(.985); filter: blur(6px);} to {opacity: 1; transform: none; filter: none;}}
+@keyframes wordup {to {transform: none;}}
+@keyframes sheen {from {background-position: 100% 0;} to {background-position: -150% 0;}}
+@keyframes fadeup {from {opacity: 0; transform: translateY(14px);} to {opacity: 1; transform: none;}}
+@keyframes radarin {from {opacity: 0; transform: scale(.86) rotate(-12deg);} to {opacity: 1; transform: none;}}
+@keyframes drift {from {transform: translate3d(0,0,0) scale(1);} to {transform: translate3d(-3%,2%,0) scale(1.08);}}
+@keyframes grow {from {transform: scaleX(0);} to {transform: scaleX(1);}}
+@keyframes rowin {from {opacity: 0; transform: translateY(8px);} to {opacity: 1; transform: none;}}
+@keyframes arc {to {stroke-dashoffset: var(--off);}}
+@keyframes wordc {to {background: var(--c);}}
+@media (prefers-reduced-motion: reduce) {
+  *, *:before, *:after {animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition: none !important;}
+  .hero .wd > span, .hero p, .chips, .radar {transform: none !important; opacity: 1 !important;}
+}
+
+/* ---------- Smaller screens (phones in the class game) ---------- */
+@media (max-width: 1100px) {.kpis, .members {grid-template-columns: repeat(2, 1fr);} .two, .halves, .hero {grid-template-columns: 1fr;}}
+@media (max-width: 640px) {.kpis, .members {grid-template-columns: 1fr;} .verdict {grid-template-columns: 1fr;} .hero {padding: 24px;}
+  [data-testid="stMainBlockContainer"], .block-container {padding: 14px 12px 40px !important;} .topbar h1 {font-size: 22px !important;}}
+
+/* the live game panel refreshes every few seconds: no entrance animation there */
+.still .card, .still li {animation: none !important;}
+/* left-align the sidebar tab labels */
+[data-testid="stSidebar"] [class*="st-key-nav_"] button > div, [data-testid="stSidebar"] [class*="st-key-nav_"] button [data-testid="stMarkdownContainer"] {justify-content: flex-start !important; text-align: left !important; width: 100%;}
+[data-testid="stSidebarResizeHandle"] {display: none !important;}
+[data-testid="stSidebar"], [data-testid="stSidebar"] > div {border-right: 0 !important; box-shadow: none !important;}
+.card td, .card th {padding-left: 8px; padding-right: 8px;}
