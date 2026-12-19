@@ -1,6 +1,8 @@
 # Tab 6: Human vs Machine. Players judge 24 website cards as real or fake, on their phones via a QR code.
 # Answers go to a shared file (votes.py); the projector shows the live class split and a nickname leaderboard.
 import os
+import socket
+from urllib.parse import urlparse
 from pathlib import Path
 
 import qrcode
@@ -22,15 +24,32 @@ TIPS = [("⌂", "Check the address", "Real SBI is onlinesbi.sbi, not sbi-kyc.onl
         ("⇢", "Read the address from the right", "The owner is the last part of the name, just before the first /")]
 
 
+def lan_ip():
+    """This laptop's address on the Wi-Fi (e.g. 10.206.60.144). Opening a UDP socket sends no data;
+    it only asks the computer which network card it would use."""
+    try:
+        s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+        s.connect(("10.255.255.255", 1))
+        ip = s.getsockname()[0]
+        s.close()
+        return ip
+    except OSError:
+        return None
+
+
 def app_url():
-    """The address phones should open: APP_URL setting if given, else the address this page was opened at."""
+    """The address phones should open: APP_URL setting if given, else the address this page was opened at.
+    'localhost' only works on the laptop itself, so it is swapped for the laptop's Wi-Fi address."""
     url = os.environ.get("APP_URL") or st.session_state.get("app_url_override")
     if not url:
         try:
             url = st.context.url
         except Exception:
             url = "http://localhost:8501/"
-    return url.split("?")[0].rstrip("/") + "/?tab=game"
+    p = urlparse(url if "://" in url else "http://" + url)
+    if p.hostname in ("localhost", "127.0.0.1", "::1", "0.0.0.0") and lan_ip():
+        p = p._replace(netloc=f"{lan_ip()}:{p.port or 8501}")
+    return f"{p.scheme}://{p.netloc}/?tab=game"
 
 
 def qr_svg(url):
@@ -94,8 +113,8 @@ def presenter_controls(cards, state):
         if c4.button("Reset class", type="secondary", use_container_width=True):
             votes.reset()
             st.rerun()
-        st.text_input("Address for the QR code (use the Network URL or the Streamlit Cloud link)",
-                      key="app_url_override", placeholder="http://192.168.1.5:8501")
+        st.text_input("Address for the QR code (leave empty to use this laptop's Wi-Fi address, or paste the Streamlit Cloud link)",
+                      key="app_url_override", placeholder="empty = this laptop's Wi-Fi address")
         st.caption(f"Card {state['round'] % len(cards) + 1} of {len(cards)} · class mode {'on' if state['class_on'] else 'off'}")
 
 
