@@ -1,0 +1,11 @@
+# Packages for the dashboard on Streamlit Community Cloud (it reads this file, next to app.py,
+# instead of the repo's requirements.txt, so the notebook-only packages like gensim are not installed).
+# Same versions as the Mac where the snapshot models were saved: the .pkl files need scikit-learn 1.10.0.
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.10.0
+scipy==1.18.1
+joblib==1.6.0
+nltk==3.10.4
+qrcode==8.3.1
