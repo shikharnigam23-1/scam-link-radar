@@ -133,7 +133,10 @@ app/
    - **Multiplayer**
      - Players join by a QR code (made with the `qrcode` package) pointing at the app's URL with
        `?tab=game`.
-     - Each phone keeps its score in `st.session_state`.
+     - Each player types a nickname when they join. Each phone keeps its score in `st.session_state`, and
+       every answer (nickname, card, vote, right or wrong, points) goes to the shared file.
+     - The projector shows a live top-10 leaderboard by nickname (decided Dec 19: leaderboard only, no
+       Google Sheet). Results last for the session only.
      - Class votes are appended to a small shared file, `app/votes.json` (written with a file lock).
      - The presenter screen shows the live split ("58% said fake") and the scoreboard (class average
        against the model).
