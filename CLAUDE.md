@@ -9,7 +9,7 @@ Read `docs/PLAN.md` for the phases, steps and current status before starting wor
 - Where things run:
   - `01_collect` and `01b_new_domains` (they touch live websites) run ONLY in **Google Colab in the browser** (opened from GitHub). They save `pages.csv` and `new_domains.csv` to Google Drive (`MyDrive/ABA_Scam_Radar`). `drive.mount()` does not work through the VS Code Colab extension.
   - `02`, `03`, `04` and the Streamlit app run **locally on the Mac** in VS Code (Python 3.12 venv, `pip install -r requirements.txt`). They only read text from the CSVs, never visit websites. Before running, Shikhar downloads the latest `pages.csv` and `new_domains.csv` from Drive into `data/`.
-  - Local paths: data in `data/`, features in `data/features/`, models in `models/` (`best_model.pkl`, `vectorizer.pkl`), tables and figures in `results/`. Never commit CSVs or .pkl files (see .gitignore).
+  - Local paths: data in `data/`, features in `data/features/`, models in `models/` (`best_model.pkl`, `vectorizer.pkl`), tables and figures in `results/`. Never commit CSVs or .pkl files (see .gitignore). Only exception (Shikhar, Dec 19): the small deploy snapshot in `app/snapshot/` (trained models + summary tables + sample rows with text only, made by `app/make_snapshot.py`) so the app runs on Streamlit Community Cloud.
 - Only use algorithms taught in the course: Naive Bayes, KNN, Decision Tree, Random Forest, SVM, ANN (MLPClassifier), PCA, K-means, BoW, TF-IDF, cosine similarity, Word2Vec, FastText. BERT is optional, only at the end.
 
 ## Safety rules (never relax these)

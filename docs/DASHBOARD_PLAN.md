@@ -154,8 +154,8 @@ app/
 5. Tab 6: the game in single-player mode, then the shared votes and QR code.
 6. Offline snapshot mode: a script `app/make_snapshot.py` writes small, safe files (KPIs, tables, model
    results, 300 sample rows with text only) to `app/snapshot/`, so the app can run on Streamlit
-   Community Cloud without the full CSVs. The models are small, so add a note in .gitignore allowing only
-   `app/snapshot/*.pkl`. (Decision for Shikhar, because it changes the "never commit .pkl" rule.)
+   Community Cloud without the full CSVs. Decided Dec 19: committing `app/snapshot/` (including its .pkl
+   models) is allowed; .gitignore and CLAUDE.md already say so. Keep it small (under ~20 MB).
 7. Deploy to Streamlit Community Cloud (free, works with a private GitHub repo) and test the QR game on
    2 phones.
 8. Polish: check light and dark, a laptop and a projector, the keyboard, and reduced motion. Time the

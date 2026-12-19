@@ -11,3 +11,7 @@ __pycache__/
 .DS_Store
 models/*.model
 models/*.npy
+
+# deploy snapshot for Streamlit Cloud is allowed (Shikhar, Dec 19)
+!app/snapshot/
+!app/snapshot/**
